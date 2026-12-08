@@ -1,7 +1,1386 @@
 {
   "list": "awesome-ai-jobs",
-  "generated_at": "2026-12-07T17:15:53+00:00",
+  "generated_at": "2026-12-08T16:54:24+00:00",
   "jobs": [
+    {
+      "id": "6b17fcf6e47e65238a909796",
+      "company": "Clera",
+      "title": "Founding Applied AI Engineer",
+      "locations": [
+        "San Francisco"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 180000,
+        "annual_max": 230000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 180000.0,
+        "max": 230000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-08T12:42:55.479",
+      "last_checked_at": "2026-12-08T12:49:58.344",
+      "apply_url": "https://jobs.ashbyhq.com/Clera/ffc62ec0-01f8-435e-ad5d-6d482a756d53",
+      "job_url": "https://jobsglitch.com/jobs/6b17fcf6e47e65238a909796",
+      "source": "ashby"
+    },
+    {
+      "id": "6b17b07ee47e65238a784364",
+      "company": "Network Plus",
+      "title": "AI Engineer",
+      "locations": [
+        "Worsley"
+      ],
+      "countries": [
+        "Australia"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "GBP",
+        "band": "50k-75k",
+        "min": 60000.0,
+        "max": 75000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-08T07:23:41.300",
+      "last_checked_at": "2026-12-08T07:23:42.146",
+      "apply_url": "https://networkplus.pinpointhq.com/en/postings/9b42dc07-2108-442f-8411-48e917f62838",
+      "job_url": "https://jobsglitch.com/jobs/6b17b07ee47e65238a784364",
+      "source": "pinpoint"
+    },
+    {
+      "id": "6b17bc80e47e65238a7bc608",
+      "company": "Harness",
+      "title": "Staff Software Engineer II - IAM",
+      "locations": [
+        "Mountain View, California, United States; San Francisco, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 181000,
+        "annual_max": 226000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 181000.0,
+        "max": 226000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-08T05:36:55.000",
+      "last_checked_at": "2026-12-08T08:14:56.201",
+      "apply_url": "https://www.harness.io/company/jobs/apply?gh_jid=5318745007&gh_jid=5318745007",
+      "job_url": "https://jobsglitch.com/jobs/6b17bc80e47e65238a7bc608",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b178644e47e65238a6ba98a",
+      "company": "Snowflake",
+      "title": "Senior Forward Deployed Engineer - AI/ML",
+      "locations": [
+        "US-CA-Menlo Park",
+        "US-NY-New York"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 200000,
+        "annual_max": 287500,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 200000.0,
+        "max": 287500.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-08T04:16:10.762",
+      "last_checked_at": "2026-12-08T04:23:34.694",
+      "apply_url": "https://jobs.ashbyhq.com/snowflake/2cdae7d2-7886-4739-b9fe-3b3565ba65d1",
+      "job_url": "https://jobsglitch.com/jobs/6b178644e47e65238a6ba98a",
+      "source": "ashby"
+    },
+    {
+      "id": "6b175b71e47e65238a5e8391",
+      "company": "Shield",
+      "title": "Sr. Staff Software Engineer - Legal Technology",
+      "locations": [
+        "Remote"
+      ],
+      "countries": null,
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 194880,
+        "annual_max": 292320,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 194880.0,
+        "max": 292320.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-08T00:24:00.846",
+      "last_checked_at": "2026-12-08T14:52:49.039",
+      "apply_url": "https://jobs.ashbyhq.com/shield/9fd8f922-a811-46bd-bcff-8d7979a93249",
+      "job_url": "https://jobsglitch.com/jobs/6b175b71e47e65238a5e8391",
+      "source": "ashby"
+    },
+    {
+      "id": "6b175d77e47e65238a5f2886",
+      "company": "IonQ",
+      "title": "Principal Distributed Systems Engineer",
+      "locations": [
+        "Santa Clara, California, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 224000,
+        "annual_max": 336000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 224000.0,
+        "max": 336000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-08T00:00:54.000",
+      "last_checked_at": "2026-12-08T01:29:28.020",
+      "apply_url": "https://ionq.com/job?gh_jid=6227292004",
+      "job_url": "https://jobsglitch.com/jobs/6b175d77e47e65238a5f2886",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b17964ae47e65238a707070",
+      "company": "Second Nature",
+      "title": "Staff Software Engineer",
+      "locations": [
+        "Remote, USA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 175000,
+        "annual_max": 195000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 175000.0,
+        "max": 195000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T23:13:59.421",
+      "last_checked_at": "2026-12-08T05:31:54.687",
+      "apply_url": "https://jobs.ashbyhq.com/second-nature/c0e17e95-fdf2-4a22-9cf6-324b43d32ff1",
+      "job_url": "https://jobsglitch.com/jobs/6b17964ae47e65238a707070",
+      "source": "ashby"
+    },
+    {
+      "id": "6b173cbde47e65238a55a658",
+      "company": "Anduril Industries",
+      "title": "Staff Software Security Engineer",
+      "locations": [
+        "Costa Mesa, California, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 220000,
+        "annual_max": 292000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 220000.0,
+        "max": 292000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T22:46:36.000",
+      "last_checked_at": "2026-12-08T11:19:17.398",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/4745776007?gh_jid=4745776007",
+      "job_url": "https://jobsglitch.com/jobs/6b173cbde47e65238a55a658",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b17390ee47e65238a54b14e",
+      "company": "Clera",
+      "title": "Senior Applied Research Engineer",
+      "locations": [
+        "San Francisco"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 180000,
+        "annual_max": 250000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 180000.0,
+        "max": 250000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T22:44:57.730",
+      "last_checked_at": "2026-12-08T12:49:58.344",
+      "apply_url": "https://jobs.ashbyhq.com/Clera/7c21e20a-c558-44bc-9884-8c2d0dcba156",
+      "job_url": "https://jobsglitch.com/jobs/6b17390ee47e65238a54b14e",
+      "source": "ashby"
+    },
+    {
+      "id": "6b177343e47e65238a65875c",
+      "company": "MeridianLink",
+      "title": "Staff Software Engineer",
+      "locations": [
+        "US Remote"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 126000,
+        "annual_max": 195000,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 126000.0,
+        "max": 195000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T22:23:22.524",
+      "last_checked_at": "2026-12-08T03:02:27.279",
+      "apply_url": "https://jobs.ashbyhq.com/meridianlink/876b7abd-7452-40a0-9d30-23b197639ff2",
+      "job_url": "https://jobsglitch.com/jobs/6b177343e47e65238a65875c",
+      "source": "ashby"
+    },
+    {
+      "id": "6b173cdee47e65238a55ae44",
+      "company": "Zscaler",
+      "title": "Senior Security Automation Engineer, AI & Business Processes",
+      "locations": [
+        "Remote - USA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 134000,
+        "annual_max": 167500,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 134000.0,
+        "max": 167500.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T22:13:04.000",
+      "last_checked_at": "2026-12-08T11:12:08.783",
+      "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5319126007",
+      "job_url": "https://jobsglitch.com/jobs/6b173cdee47e65238a55ae44",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b175704e47e65238a5d0d22",
+      "company": "Rula",
+      "title": "Senior Forward Deployed Engineer, Applied AI",
+      "locations": [
+        "Remote - United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 180000,
+        "annual_max": 221000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 180000.0,
+        "max": 221000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T22:05:37.581",
+      "last_checked_at": "2026-12-08T01:01:56.165",
+      "apply_url": "https://jobs.ashbyhq.com/rula/e00921e0-a0e0-425d-8987-1211fba11397",
+      "job_url": "https://jobsglitch.com/jobs/6b175704e47e65238a5d0d22",
+      "source": "ashby"
+    },
+    {
+      "id": "6b1730a7e47e65238a525590",
+      "company": "iwoca",
+      "title": "Senior Software Engineer - AI Agents",
+      "locations": [
+        "London"
+      ],
+      "countries": [
+        "United Kingdom"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "GBP",
+        "band": "75k-100k",
+        "min": 80000.0,
+        "max": 120000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T22:03:10.117",
+      "last_checked_at": "2026-12-08T12:03:35.098",
+      "apply_url": "https://jobs.ashbyhq.com/iwoca.co.uk/268adac5-f9a4-4361-9d11-31d2cb7f871a",
+      "job_url": "https://jobsglitch.com/jobs/6b1730a7e47e65238a525590",
+      "source": "ashby"
+    },
+    {
+      "id": "6b174582e47e65238a5808b9",
+      "company": "Samsung Semiconductor",
+      "title": "Staff Engineer, Compiler",
+      "locations": [
+        "San Jose, California, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 163000,
+        "annual_max": 253000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 163000.0,
+        "max": 253000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T21:22:03.000",
+      "last_checked_at": "2026-12-08T12:25:26.266",
+      "apply_url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227070003",
+      "job_url": "https://jobsglitch.com/jobs/6b174582e47e65238a5808b9",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b173993e47e65238a54df90",
+      "company": "GitLab",
+      "title": "Staff Security Engineer, IAM",
+      "locations": [
+        "Remote, Canada; Remote, United States"
+      ],
+      "countries": [
+        "Canada",
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 168000,
+        "annual_max": 238000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 168000.0,
+        "max": 238000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T21:21:02.000",
+      "last_checked_at": "2026-12-08T12:42:49.750",
+      "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8970034002",
+      "job_url": "https://jobsglitch.com/jobs/6b173993e47e65238a54df90",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b173da2e47e65238a55e8e4",
+      "company": "Roblox",
+      "title": "Senior/Principal AI Platform Engineer, Foundation AI",
+      "locations": [
+        "San Mateo, CA, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 301160,
+        "annual_max": 351940,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 301160.0,
+        "max": 351940.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T21:10:01.000",
+      "last_checked_at": "2026-12-08T11:56:26.878",
+      "apply_url": "https://careers.roblox.com/jobs/8407613?gh_jid=8407613",
+      "job_url": "https://jobsglitch.com/jobs/6b173da2e47e65238a55e8e4",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b17504ae47e65238a5b15a0",
+      "company": "Reflexivity",
+      "title": "Sr. Backend Engineer (Go), Staff Engineering - London",
+      "locations": [
+        "London"
+      ],
+      "countries": [
+        "United Kingdom"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "GBP",
+        "band": "75k-100k",
+        "min": 97000.0,
+        "max": 123000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T21:00:26.000",
+      "last_checked_at": "2026-12-08T12:33:46.514",
+      "apply_url": "https://reflexivity.firststage.co/jobs?gh_jid=5312066007",
+      "job_url": "https://jobsglitch.com/jobs/6b17504ae47e65238a5b15a0",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b17504ae47e65238a5b15a6",
+      "company": "Reflexivity",
+      "title": "Sr. Backend Engineer (Go), Staff Engineering - New York",
+      "locations": [
+        "New York"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 189000,
+        "annual_max": 241000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 189000.0,
+        "max": 241000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T21:00:18.000",
+      "last_checked_at": "2026-12-08T12:33:46.514",
+      "apply_url": "https://reflexivity.firststage.co/jobs?gh_jid=5312060007",
+      "job_url": "https://jobsglitch.com/jobs/6b17504ae47e65238a5b15a6",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b174003e47e65238a5691bf",
+      "company": "Achira",
+      "title": "Machine Learning Research Engineer (MLRE) — Data",
+      "locations": [
+        "San Francisco Office",
+        "New York Office"
+      ],
+      "countries": [
+        "Mexico",
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 175000,
+        "annual_max": 375000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 175000.0,
+        "max": 375000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T20:40:42.927",
+      "last_checked_at": "2026-12-08T11:24:23.712",
+      "apply_url": "https://jobs.ashbyhq.com/achira/9cfb0ced-5b1a-4e2c-b4a4-5b0c4cb0675f",
+      "job_url": "https://jobsglitch.com/jobs/6b174003e47e65238a5691bf",
+      "source": "ashby"
+    },
+    {
+      "id": "6b175663e47e65238a5cd2fa",
+      "company": "Tabs",
+      "title": "Staff Software Engineer",
+      "locations": [
+        "New York City, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 200000,
+        "annual_max": 250000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 200000.0,
+        "max": 250000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T20:05:20.144",
+      "last_checked_at": "2026-12-08T13:29:39.355",
+      "apply_url": "https://jobs.ashbyhq.com/Tabs/b34b0f8e-811c-442a-91d2-e91ac990fc66",
+      "job_url": "https://jobsglitch.com/jobs/6b175663e47e65238a5cd2fa",
+      "source": "ashby"
+    },
+    {
+      "id": "6b172028e47e65238a4de2fd",
+      "company": "CentralReach",
+      "title": "AI Integration Engineer",
+      "locations": [
+        "Holmdel, NJ"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 100000,
+        "annual_max": 125000,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 100000.0,
+        "max": 125000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T19:50:03.000",
+      "last_checked_at": "2026-12-08T10:53:11.847",
+      "apply_url": "https://job-boards.greenhouse.io/centralreach/jobs/4533112009",
+      "job_url": "https://jobsglitch.com/jobs/6b172028e47e65238a4de2fd",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b170f15e47e65238a48eb36",
+      "company": "Perplexity",
+      "title": "Member of Technical Staff (Software Engineer, Voice Products)",
+      "locations": [
+        "San Francisco"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 220000,
+        "annual_max": 405000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 220000.0,
+        "max": 405000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T19:30:46.373",
+      "last_checked_at": "2026-12-08T11:17:54.383",
+      "apply_url": "https://jobs.ashbyhq.com/Perplexity/aafb1cde-3545-4c6f-ac57-6a8d462199c3",
+      "job_url": "https://jobsglitch.com/jobs/6b170f15e47e65238a48eb36",
+      "source": "ashby"
+    },
+    {
+      "id": "6b1713bce47e65238a4a56ee",
+      "company": "Snowflake",
+      "title": "Staff Software Engineer, Continuous Integration",
+      "locations": [
+        "US-WA-Bellevue"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 236000,
+        "annual_max": 339200,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 236000.0,
+        "max": 339200.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T19:30:03.055",
+      "last_checked_at": "2026-12-08T08:24:39.435",
+      "apply_url": "https://jobs.ashbyhq.com/snowflake/9303d19f-cf79-4ec3-a071-23130e0f76d4",
+      "job_url": "https://jobsglitch.com/jobs/6b1713bce47e65238a4a56ee",
+      "source": "ashby"
+    },
+    {
+      "id": "6b174eb0e47e65238a5a8392",
+      "company": "CloudZero",
+      "title": "Staff Data Platform Engineer, Analytics Serving",
+      "locations": [
+        "Boston, MA",
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 180000,
+        "annual_max": 240000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 180000.0,
+        "max": 240000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T19:26:09.519",
+      "last_checked_at": "2026-12-08T00:26:24.726",
+      "apply_url": "https://jobs.ashbyhq.com/CloudZero/bc09ac10-fab2-4bc4-bbd2-a434e8c93742",
+      "job_url": "https://jobsglitch.com/jobs/6b174eb0e47e65238a5a8392",
+      "source": "ashby"
+    },
+    {
+      "id": "6b170f42e47e65238a48f7fb",
+      "company": "Accenture Federal Services",
+      "title": "Principal Software Engineer",
+      "locations": [
+        "Washington, DC"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 177900,
+        "annual_max": 203600,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 177900.0,
+        "max": 203600.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T19:21:12.000",
+      "last_checked_at": "2026-12-08T07:58:08.408",
+      "apply_url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4733672006?gh_jid=4733672006",
+      "job_url": "https://jobsglitch.com/jobs/6b170f42e47e65238a48f7fb",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b170fb4e47e65238a4927f7",
+      "company": "Engine",
+      "title": "Sr. AI Platform Engineer",
+      "locations": [
+        "Remote - US"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 135150,
+        "annual_max": 187000,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 135150.0,
+        "max": 187000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T19:16:07.000",
+      "last_checked_at": "2026-12-08T08:58:18.410",
+      "apply_url": "https://job-boards.greenhouse.io/engine/jobs/8223985003",
+      "job_url": "https://jobsglitch.com/jobs/6b170fb4e47e65238a4927f7",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b170fb4e47e65238a492812",
+      "company": "Engine",
+      "title": "Staff AI Platform Engineer",
+      "locations": [
+        "Remote - US"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 195100,
+        "annual_max": 270000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 195100.0,
+        "max": 270000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T19:10:00.000",
+      "last_checked_at": "2026-12-08T08:58:18.410",
+      "apply_url": "https://job-boards.greenhouse.io/engine/jobs/8223263003",
+      "job_url": "https://jobsglitch.com/jobs/6b170fb4e47e65238a492812",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b173da2e47e65238a55e8d5",
+      "company": "Roblox",
+      "title": "Principal Software Engineer - Communication Safety",
+      "locations": [
+        "San Mateo, CA, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 295250,
+        "annual_max": 345040,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 295250.0,
+        "max": 345040.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T18:58:35.000",
+      "last_checked_at": "2026-12-08T11:56:26.878",
+      "apply_url": "https://careers.roblox.com/jobs/8386818?gh_jid=8386818",
+      "job_url": "https://jobsglitch.com/jobs/6b173da2e47e65238a55e8d5",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b172f0ee47e65238a51cf57",
+      "company": "Stand Insurance",
+      "title": "Machine Learning Engineer (Physics AI)",
+      "locations": [
+        "San Francisco"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 225000,
+        "annual_max": 275000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 225000.0,
+        "max": 275000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T18:57:27.888",
+      "last_checked_at": "2026-12-08T11:21:35.668",
+      "apply_url": "https://jobs.ashbyhq.com/StandInsurance/eefe6ade-b3f1-4384-9e88-c517b312639e",
+      "job_url": "https://jobsglitch.com/jobs/6b172f0ee47e65238a51cf57",
+      "source": "ashby"
+    },
+    {
+      "id": "6b1703cde47e65238a44809b",
+      "company": "Anduril Industries",
+      "title": "Machine Learning Research Scientist, Battlespace Awareness",
+      "locations": [
+        "Broomfield, Colorado, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 144000,
+        "annual_max": 192000,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 144000.0,
+        "max": 192000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T18:53:49.000",
+      "last_checked_at": "2026-12-08T07:16:08.234",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5318860007?gh_jid=5318860007",
+      "job_url": "https://jobsglitch.com/jobs/6b1703cde47e65238a44809b",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b1703cde47e65238a44809e",
+      "company": "Anduril Industries",
+      "title": "Machine Learning Research Scientist, Battlespace Awareness",
+      "locations": [
+        "Waltham, Massachusetts, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 167000,
+        "annual_max": 222000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 167000.0,
+        "max": 222000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T18:52:40.000",
+      "last_checked_at": "2026-12-08T07:16:08.234",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5318858007?gh_jid=5318858007",
+      "job_url": "https://jobsglitch.com/jobs/6b1703cde47e65238a44809e",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b170cbce47e65238a48385b",
+      "company": "Zocdoc",
+      "title": "Staff Software Engineer, Zo",
+      "locations": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 210000,
+        "annual_max": 285000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 210000.0,
+        "max": 285000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T18:39:48.000",
+      "last_checked_at": "2026-12-08T12:19:05.893",
+      "apply_url": "https://job-boards.greenhouse.io/zocdoc/jobs/8446987",
+      "job_url": "https://jobsglitch.com/jobs/6b170cbce47e65238a48385b",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b173ecde47e65238a563283",
+      "company": "Clarity Innovations",
+      "title": "Forward Deployed Senior Principal Network Engineer",
+      "locations": [
+        "Annapolis Junction MD"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 122100,
+        "annual_max": 207600,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 122100.0,
+        "max": 207600.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T18:36:59.000",
+      "last_checked_at": "2026-12-08T13:04:07.653",
+      "apply_url": "https://job-boards.greenhouse.io/clarityinnovates/jobs/5317468007",
+      "job_url": "https://jobsglitch.com/jobs/6b173ecde47e65238a563283",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b173ecde47e65238a563280",
+      "company": "Clarity Innovations",
+      "title": "Forward Deployed Principal Artificial Intelligence Engineer",
+      "locations": [
+        "Annapolis Junction, MD"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 145900,
+        "annual_max": 248000,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 145900.0,
+        "max": 248000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T18:36:36.000",
+      "last_checked_at": "2026-12-08T13:04:07.653",
+      "apply_url": "https://job-boards.greenhouse.io/clarityinnovates/jobs/5317148007",
+      "job_url": "https://jobsglitch.com/jobs/6b173ecde47e65238a563280",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b175fc4e47e65238a5fe780",
+      "company": "Checkr",
+      "title": "Senior Machine Learning Engineer",
+      "locations": [
+        "San Francisco, California, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 207000,
+        "annual_max": 244000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 207000.0,
+        "max": 244000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T18:25:12.000",
+      "last_checked_at": "2026-12-08T13:39:49.238",
+      "apply_url": "https://job-boards.greenhouse.io/checkr/jobs/8457902",
+      "job_url": "https://jobsglitch.com/jobs/6b175fc4e47e65238a5fe780",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b1701e6e47e65238a43cea2",
+      "company": "XDOF",
+      "title": "Member of Technical Staff, Embedded Algorithms",
+      "locations": [
+        "San Mateo On-site"
+      ],
+      "countries": [
+        "Philippines"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 190000,
+        "annual_max": 240000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 190000.0,
+        "max": 240000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T18:21:10.855",
+      "last_checked_at": "2026-12-08T07:29:00.089",
+      "apply_url": "https://jobs.ashbyhq.com/XDOF/cc6173db-0c67-4f4b-ac35-60a47cf48a36",
+      "job_url": "https://jobsglitch.com/jobs/6b1701e6e47e65238a43cea2",
+      "source": "ashby"
+    },
+    {
+      "id": "6b1701e6e47e65238a43ce98",
+      "company": "XDOF",
+      "title": "Member of Technical Staff, Embedded Systems",
+      "locations": [
+        "San Mateo Hybrid"
+      ],
+      "countries": [
+        "Philippines"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 190000,
+        "annual_max": 240000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 190000.0,
+        "max": 240000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T18:13:44.222",
+      "last_checked_at": "2026-12-08T07:29:00.089",
+      "apply_url": "https://jobs.ashbyhq.com/XDOF/c4a4b6e0-d657-4a59-9203-fe2a1cb0832f",
+      "job_url": "https://jobsglitch.com/jobs/6b1701e6e47e65238a43ce98",
+      "source": "ashby"
+    },
+    {
+      "id": "6b1703d6e47e65238a4486b7",
+      "company": "Anduril Industries",
+      "title": "Senior Machine Learning Research Scientist, Battlespace Awareness",
+      "locations": [
+        "Waltham, Massachusetts, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 191000,
+        "annual_max": 254000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 191000.0,
+        "max": 254000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T17:49:19.000",
+      "last_checked_at": "2026-12-08T07:16:08.234",
+      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5318758007?gh_jid=5318758007",
+      "job_url": "https://jobsglitch.com/jobs/6b1703d6e47e65238a4486b7",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b16f749e47e65238a406a4b",
+      "company": "Roblox",
+      "title": "Senior Network Engineer, AI Infra",
+      "locations": [
+        "San Mateo, CA, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 200690,
+        "annual_max": 248160,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 200690.0,
+        "max": 248160.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T17:46:45.000",
+      "last_checked_at": "2026-12-08T08:22:28.850",
+      "apply_url": "https://careers.roblox.com/jobs/8440674?gh_jid=8440674",
+      "job_url": "https://jobsglitch.com/jobs/6b16f749e47e65238a406a4b",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b17023be47e65238a43eb6e",
+      "company": "Clera",
+      "title": "Member of Technical Staff",
+      "locations": [
+        "San Francisco"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 130000,
+        "annual_max": 220000,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 130000.0,
+        "max": 220000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T17:16:42.997",
+      "last_checked_at": "2026-12-08T08:49:18.712",
+      "apply_url": "https://jobs.ashbyhq.com/Clera/afe98c5a-fbdb-45ad-92ee-a7315f4a1d11",
+      "job_url": "https://jobsglitch.com/jobs/6b17023be47e65238a43eb6e",
+      "source": "ashby"
+    },
+    {
+      "id": "6b17023be47e65238a43ec14",
+      "company": "Clera",
+      "title": "AI Researcher / Engineer",
+      "locations": [
+        "United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 1000000,
+        "annual_max": 1000000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 1000000.0,
+        "max": 1000000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T17:14:40.445",
+      "last_checked_at": "2026-12-08T08:49:18.712",
+      "apply_url": "https://jobs.ashbyhq.com/Clera/304fa9c1-98b9-497c-9bab-03dac7864b27",
+      "job_url": "https://jobsglitch.com/jobs/6b17023be47e65238a43ec14",
+      "source": "ashby"
+    },
+    {
+      "id": "6b17490fe47e65238a58de92",
+      "company": "Revin",
+      "title": "Applied AI Engineer — Conversational Agents",
+      "locations": [
+        "New York City"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 150000,
+        "annual_max": 225000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 150000.0,
+        "max": 225000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T17:05:42.185",
+      "last_checked_at": "2026-12-08T12:32:35.638",
+      "apply_url": "https://jobs.ashbyhq.com/revin/9509c086-f27c-4079-991b-a413e248c262",
+      "job_url": "https://jobsglitch.com/jobs/6b17490fe47e65238a58de92",
+      "source": "ashby"
+    },
+    {
+      "id": "6b170fcce47e65238a492c55",
+      "company": "Hearst",
+      "title": "Staff Machine Learning Engineer",
+      "locations": [
+        "Remote - US"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 168000,
+        "annual_max": 235000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 168000.0,
+        "max": 235000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T16:58:22.000",
+      "last_checked_at": "2026-12-08T09:29:28.326",
+      "apply_url": "https://job-boards.greenhouse.io/hearst/jobs/4534003009",
+      "job_url": "https://jobsglitch.com/jobs/6b170fcce47e65238a492c55",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b170757e47e65238a466531",
+      "company": "Abridge",
+      "title": "Member of Technical Staff, Developer Experience",
+      "locations": [
+        "SF Office"
+      ],
+      "countries": [
+        "Mexico"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 185000,
+        "annual_max": 240000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 185000.0,
+        "max": 240000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T16:29:35.300",
+      "last_checked_at": "2026-12-08T12:14:55.379",
+      "apply_url": "https://jobs.ashbyhq.com/Abridge/5b686c75-410b-4a3d-be8a-a3772ea70ca5",
+      "job_url": "https://jobsglitch.com/jobs/6b170757e47e65238a466531",
+      "source": "ashby"
+    },
+    {
+      "id": "6b1711dae47e65238a49ca3d",
+      "company": "Lavendo",
+      "title": "Forward Deployed Engineer, Agentic AI for Chip Design (San Jose, On-site)",
+      "locations": [
+        "San Jose"
+      ],
+      "countries": [
+        "Costa Rica"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 180000,
+        "annual_max": 300000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 180000.0,
+        "max": 300000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T15:56:41.420",
+      "last_checked_at": "2026-12-08T11:33:33.856",
+      "apply_url": "https://jobs.ashbyhq.com/lavendo/62449f4b-7a60-4414-9087-4d99ddb9eda4",
+      "job_url": "https://jobsglitch.com/jobs/6b1711dae47e65238a49ca3d",
+      "source": "ashby"
+    },
+    {
+      "id": "6b16e49ae47e65238a3b2e84",
+      "company": "Altana",
+      "title": "Senior Staff Software Engineer, Cloud FinOps",
+      "locations": [
+        "Brooklyn, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 215000,
+        "annual_max": 255000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 215000.0,
+        "max": 255000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T15:17:06.000",
+      "last_checked_at": "2026-12-08T06:38:58.585",
+      "apply_url": "https://job-boards.greenhouse.io/altanaai/jobs/8226790003",
+      "job_url": "https://jobsglitch.com/jobs/6b16e49ae47e65238a3b2e84",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b17068de47e65238a461f14",
+      "company": "Agero",
+      "title": "Principal DevOps Engineer",
+      "locations": [
+        "Remote"
+      ],
+      "countries": null,
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 180000,
+        "annual_max": 215000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 180000.0,
+        "max": 215000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T15:02:53.000",
+      "last_checked_at": "2026-12-08T07:48:52.146",
+      "apply_url": "https://www.agero.com/available-jobs?gh_jid=8940992002",
+      "job_url": "https://jobsglitch.com/jobs/6b17068de47e65238a461f14",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b16c87ce47e65238a32755a",
+      "company": "Google",
+      "title": "Staff Software Engineer, Site Reliability Engineering, Raxium",
+      "locations": [
+        "Fremont, CA, USA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 207000,
+        "annual_max": 300000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 207000.0,
+        "max": 300000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T14:37:37.000",
+      "last_checked_at": "2026-12-08T16:27:30.803",
+      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/94260901317616326-staff-software-engineer-site-reliability-engineering-raxium",
+      "job_url": "https://jobsglitch.com/jobs/6b16c87ce47e65238a32755a",
+      "source": "google"
+    },
+    {
+      "id": "6b180a99e47e65238a958dde",
+      "company": "Polara",
+      "title": "Founding Engineer @ AI Legal Tech (m/f/d)",
+      "locations": [
+        "Berlin, Germany"
+      ],
+      "countries": [
+        "Germany"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "EUR",
+        "band": "30k-50k",
+        "min": 42000.0,
+        "max": 72000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T13:48:45.213",
+      "last_checked_at": "2026-12-08T13:48:09.318",
+      "apply_url": "https://join.com/companies/polaraworld/17020619-founding-engineer-ai-legal-tech-m-f-d",
+      "job_url": "https://jobsglitch.com/jobs/6b180a99e47e65238a958dde",
+      "source": "join_com"
+    },
+    {
+      "id": "6b16ab3ee47e65238a28b8d9",
+      "company": "Google",
+      "title": "Staff Embedded Software Engineer, Pixel Interfaces",
+      "locations": [
+        "Mountain View, CA, USA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 207000,
+        "annual_max": 300000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 207000.0,
+        "max": 300000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T12:38:26.000",
+      "last_checked_at": "2026-12-08T14:20:32.223",
+      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/127082422918357702-staff-embedded-software-engineer-pixel-interfaces",
+      "job_url": "https://jobsglitch.com/jobs/6b16ab3ee47e65238a28b8d9",
+      "source": "google"
+    },
+    {
+      "id": "6b16c9cce47e65238a32d781",
+      "company": "Google",
+      "title": "Staff Software Engineer, Pixel Graphics GPU Software",
+      "locations": [
+        "Mountain View, CA, USA",
+        "San Diego, CA, USA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 207000,
+        "annual_max": 300000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 207000.0,
+        "max": 300000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T12:38:23.000",
+      "last_checked_at": "2026-12-08T16:27:30.803",
+      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/77824301993992902-staff-software-engineer-pixel-graphics-gpu-software",
+      "job_url": "https://jobsglitch.com/jobs/6b16c9cce47e65238a32d781",
+      "source": "google"
+    },
     {
       "id": "6b16cafbe47e65238a334167",
       "company": "Viewpointsystem GmbH",
@@ -30,6 +1409,33 @@
       "source": "join_com"
     },
     {
+      "id": "6b16ab78e47e65238a28c395",
+      "company": "Google",
+      "title": "Staff Software Engineer, AI/ML Recommendations, Rankings, Predictions",
+      "locations": [
+        "Mountain View, CA, USA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 207000,
+        "annual_max": 300000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 207000.0,
+        "max": 300000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-07T11:06:12.000",
+      "last_checked_at": "2026-12-08T14:20:32.223",
+      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/104331053438509766-staff-software-engineer-ai-ml-recommendations-rankings-predictions",
+      "job_url": "https://jobsglitch.com/jobs/6b16ab78e47e65238a28c395",
+      "source": "google"
+    },
+    {
       "id": "6b1670e5e47e65238a169730",
       "company": "SpotOn",
       "title": "Senior Software Engineer II (AI, Guest Engagement)",
@@ -51,37 +1457,10 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-07T08:30:14.759",
-      "last_checked_at": "2026-12-07T08:40:05.083",
+      "last_checked_at": "2026-12-08T10:52:31.991",
       "apply_url": "https://jobs.ashbyhq.com/spoton/0b2ed2ed-dfa2-467f-b518-e830ba9bd4b9",
       "job_url": "https://jobsglitch.com/jobs/6b1670e5e47e65238a169730",
       "source": "ashby"
-    },
-    {
-      "id": "6b1691a1e47e65238a200015",
-      "company": "Anthropic",
-      "title": "Staff+ Software Engineer, ML Infrastructure",
-      "locations": [
-        "San Francisco, CA | New York City, NY | Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 320000,
-        "annual_max": 485000,
-        "currency": "USD",
-        "band": "200k+",
-        "min": 320000.0,
-        "max": 485000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-07T06:33:22.000",
-      "last_checked_at": "2026-12-07T10:59:45.481",
-      "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5499347008",
-      "job_url": "https://jobsglitch.com/jobs/6b1691a1e47e65238a200015",
-      "source": "greenhouse"
     },
     {
       "id": "6b161733e47e65238afc1432",
@@ -105,118 +1484,64 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-07T01:44:04.145",
-      "last_checked_at": "2026-12-07T02:17:26.395",
+      "last_checked_at": "2026-12-08T08:00:35.277",
       "apply_url": "https://jobs.ashbyhq.com/harvey/17c2e1da-6d41-42b8-80c6-3043685209ee",
       "job_url": "https://jobsglitch.com/jobs/6b161733e47e65238afc1432",
       "source": "ashby"
     },
     {
-      "id": "6b1603e4e47e65238af5f366",
-      "company": "Clera",
-      "title": "Member of Technical Staff, Robot Learning",
+      "id": "6b1600b4e47e65238af51fdf",
+      "company": "Emerson",
+      "title": "Principal Embedded Software Engineer",
       "locations": [
-        "San Francisco"
+        "Boulder, CO, United States"
       ],
       "countries": [
         "United States"
       ],
       "remote_friendly": false,
       "salary": {
-        "annual_min": 90000,
-        "annual_max": 150000,
+        "annual_min": 130000,
+        "annual_max": 180000,
         "currency": "USD",
-        "band": "75k-100k",
-        "min": 90000.0,
-        "max": 150000.0,
+        "band": "100k-150k",
+        "min": 130000.0,
+        "max": 180000.0,
         "period": "yearly",
         "is_estimated": false
       },
-      "posted_at": "2026-12-06T23:02:38.090",
-      "last_checked_at": "2026-12-07T12:57:59.257",
-      "apply_url": "https://jobs.ashbyhq.com/Clera/5d16791e-072c-47d1-a2a7-6f30c20eae76",
-      "job_url": "https://jobsglitch.com/jobs/6b1603e4e47e65238af5f366",
-      "source": "ashby"
+      "posted_at": "2026-12-07T00:34:00.000",
+      "last_checked_at": "2026-12-08T12:46:23.958",
+      "apply_url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015081",
+      "job_url": "https://jobsglitch.com/jobs/6b1600b4e47e65238af51fdf",
+      "source": "oracle_hcm"
     },
     {
-      "id": "6b15b2bfe47e65238adfeb50",
-      "company": "Clera",
-      "title": "Member of Technical Staff, Agents",
+      "id": "6b17a051e47e65238a734d0d",
+      "company": "Nucleus Security",
+      "title": "Staff Agentic Software Engineer - US Discover Team Lead",
       "locations": [
-        "Palo Alto"
+        "Remote, FL"
       ],
       "countries": [
         "United States"
       ],
       "remote_friendly": true,
       "salary": {
-        "annual_min": 200000,
-        "annual_max": 300000,
-        "currency": "USD",
-        "band": "200k+",
-        "min": 200000.0,
-        "max": 300000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-06T17:19:25.386",
-      "last_checked_at": "2026-12-07T08:57:05.885",
-      "apply_url": "https://jobs.ashbyhq.com/Clera/e3efd623-3a63-4570-8c63-a7ee138bcb50",
-      "job_url": "https://jobsglitch.com/jobs/6b15b2bfe47e65238adfeb50",
-      "source": "ashby"
-    },
-    {
-      "id": "6b15b2bfe47e65238adfeb43",
-      "company": "Clera",
-      "title": "Member of Technical Staff",
-      "locations": [
-        "New York"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": true,
-      "salary": {
-        "annual_min": 150000,
-        "annual_max": 215000,
+        "annual_min": 180000,
+        "annual_max": 180000,
         "currency": "USD",
         "band": "150k-200k",
-        "min": 150000.0,
-        "max": 215000.0,
+        "min": 180000.0,
+        "max": 180000.0,
         "period": "yearly",
         "is_estimated": false
       },
-      "posted_at": "2026-12-06T17:17:06.048",
-      "last_checked_at": "2026-12-07T08:57:05.885",
-      "apply_url": "https://jobs.ashbyhq.com/Clera/a30f2aff-385d-4075-9e6b-41e90fa9717e",
-      "job_url": "https://jobsglitch.com/jobs/6b15b2bfe47e65238adfeb43",
-      "source": "ashby"
-    },
-    {
-      "id": "6b15b2bfe47e65238adfeb2f",
-      "company": "Clera",
-      "title": "Lead AI Engineer",
-      "locations": [
-        "Düsseldorf"
-      ],
-      "countries": [
-        "Germany"
-      ],
-      "remote_friendly": false,
-      "salary": {
-        "annual_min": null,
-        "annual_max": null,
-        "currency": "EUR",
-        "band": "100k-150k",
-        "min": 100000.0,
-        "max": 115000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-06T17:10:46.040",
-      "last_checked_at": "2026-12-07T08:57:05.885",
-      "apply_url": "https://jobs.ashbyhq.com/Clera/734affaf-bb9a-4cc7-b632-4946fac4ab2a",
-      "job_url": "https://jobsglitch.com/jobs/6b15b2bfe47e65238adfeb2f",
-      "source": "ashby"
+      "posted_at": "2026-12-07T00:00:00.000",
+      "last_checked_at": "2026-12-08T06:14:41.844",
+      "apply_url": "https://nucleussecurity.applytojob.com/apply/uHLJoaF9JE/Staff-Agentic-Software-Engineer-US-Discover-Team-Lead",
+      "job_url": "https://jobsglitch.com/jobs/6b17a051e47e65238a734d0d",
+      "source": "jazzhr"
     },
     {
       "id": "6b14ff4be47e65238aa9c75f",
@@ -240,7 +1565,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-06T00:00:00.000",
-      "last_checked_at": "2026-12-07T06:33:51.596",
+      "last_checked_at": "2026-12-08T06:43:27.091",
       "apply_url": "https://careers.walmart.com/us/en/jobs/R-2726811",
       "job_url": "https://jobsglitch.com/jobs/6b14ff4be47e65238aa9c75f",
       "source": "walmart"
@@ -267,7 +1592,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-06T00:00:00.000",
-      "last_checked_at": "2026-12-07T06:33:51.596",
+      "last_checked_at": "2026-12-08T06:43:27.091",
       "apply_url": "https://careers.walmart.com/us/en/jobs/R-2726798",
       "job_url": "https://jobsglitch.com/jobs/6b14ff4be47e65238aa9c761",
       "source": "walmart"
@@ -294,7 +1619,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-06T00:00:00.000",
-      "last_checked_at": "2026-12-06T19:35:55.255",
+      "last_checked_at": "2026-12-08T11:24:31.797",
       "apply_url": "https://www.amazon.jobs/en/jobs/10621651/applied-scientist-genai-trust-and-store-integrity-science",
       "job_url": "https://jobsglitch.com/jobs/6b150605e47e65238aabb93b",
       "source": "amazon"
@@ -321,7 +1646,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-05T10:46:13.000",
-      "last_checked_at": "2026-12-07T16:47:16.878",
+      "last_checked_at": "2026-12-08T08:47:27.731",
       "apply_url": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503414008",
       "job_url": "https://jobsglitch.com/jobs/6b13f079725b5aba2e54b938",
       "source": "greenhouse"
@@ -348,7 +1673,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-05T10:22:14.136",
-      "last_checked_at": "2026-12-07T06:51:35.211",
+      "last_checked_at": "2026-12-08T10:19:40.817",
       "apply_url": "https://join.com/companies/remolitycom/17015010-generative-ai-engineer",
       "job_url": "https://jobsglitch.com/jobs/6b152186e47e65238ab3e2c0",
       "source": "join_com"
@@ -378,7 +1703,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-05T01:49:59.000",
-      "last_checked_at": "2026-12-07T15:46:10.867",
+      "last_checked_at": "2026-12-08T04:46:32.305",
       "apply_url": "https://job-boards.greenhouse.io/metropolis/jobs/8225920003",
       "job_url": "https://jobsglitch.com/jobs/6b136e01b55cab6e801c2edd",
       "source": "greenhouse"
@@ -407,7 +1732,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-05T01:25:35.000",
-      "last_checked_at": "2026-12-07T08:03:36.090",
+      "last_checked_at": "2026-12-08T08:09:01.200",
       "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352935",
       "job_url": "https://jobsglitch.com/jobs/6b13b40c0f261a7383fa8e16",
       "source": "oracle_hcm"
@@ -438,7 +1763,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-05T00:46:38.000",
-      "last_checked_at": "2026-12-07T08:03:36.090",
+      "last_checked_at": "2026-12-08T08:09:01.200",
       "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351941",
       "job_url": "https://jobsglitch.com/jobs/6b13b40c0f261a7383fa8e14",
       "source": "oracle_hcm"
@@ -474,7 +1799,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-05T00:08:59.143",
-      "last_checked_at": "2026-12-07T04:47:19.473",
+      "last_checked_at": "2026-12-08T12:47:46.336",
       "apply_url": "https://jobs.ashbyhq.com/serverobotics/937c9d76-c7b4-4019-a32e-93a3a0cfdf42",
       "job_url": "https://jobsglitch.com/jobs/6b138c7bb55cab6e80265285",
       "source": "ashby"
@@ -509,7 +1834,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-05T00:07:35.065",
-      "last_checked_at": "2026-12-07T04:47:19.473",
+      "last_checked_at": "2026-12-08T12:47:46.336",
       "apply_url": "https://jobs.ashbyhq.com/serverobotics/8d3291c3-e8f6-4ebb-b8a2-736cfa8969bc",
       "job_url": "https://jobsglitch.com/jobs/6b138c7bb55cab6e8026527e",
       "source": "ashby"
@@ -545,7 +1870,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-05T00:01:42.089",
-      "last_checked_at": "2026-12-07T04:47:19.473",
+      "last_checked_at": "2026-12-08T12:47:46.336",
       "apply_url": "https://jobs.ashbyhq.com/serverobotics/05b97d79-b3d2-453d-b505-e5a5e20ddfa6",
       "job_url": "https://jobsglitch.com/jobs/6b138c7bb55cab6e80265282",
       "source": "ashby"
@@ -572,7 +1897,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T22:02:36.644",
-      "last_checked_at": "2026-12-07T13:25:17.864",
+      "last_checked_at": "2026-12-08T05:25:23.772",
       "apply_url": "https://jobs.ashbyhq.com/videa.ai/af5e5f96-5694-48a4-88bf-892317fa1541",
       "job_url": "https://jobsglitch.com/jobs/6b13642ab55cab6e8018e46a",
       "source": "ashby"
@@ -599,7 +1924,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T21:22:25.000",
-      "last_checked_at": "2026-12-07T14:57:39.307",
+      "last_checked_at": "2026-12-08T03:58:00.958",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8207717003",
       "job_url": "https://jobsglitch.com/jobs/6b1397760f261a7383f23388",
       "source": "greenhouse"
@@ -626,7 +1951,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T21:21:42.922",
-      "last_checked_at": "2026-12-07T07:43:44.027",
+      "last_checked_at": "2026-12-08T08:24:39.435",
       "apply_url": "https://jobs.ashbyhq.com/snowflake/33082967-4ade-4094-a267-9bb670c70ec7",
       "job_url": "https://jobsglitch.com/jobs/6b134473b55cab6e800fc638",
       "source": "ashby"
@@ -653,38 +1978,9 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T21:17:18.395",
-      "last_checked_at": "2026-12-07T13:44:04.379",
+      "last_checked_at": "2026-12-08T05:14:24.564",
       "apply_url": "https://jobs.ashbyhq.com/baseten/56439678-00db-4d18-8ae8-80391adf0546",
       "job_url": "https://jobsglitch.com/jobs/6b135633b55cab6e801481d7",
-      "source": "ashby"
-    },
-    {
-      "id": "6b134ac5b55cab6e80118638",
-      "company": "Achira",
-      "title": "Machine Learning Research Engineer (MLRE) — Data",
-      "locations": [
-        "San Francisco Office",
-        "New York Office"
-      ],
-      "countries": [
-        "Mexico",
-        "United States"
-      ],
-      "remote_friendly": false,
-      "salary": {
-        "annual_min": 175000,
-        "annual_max": 375000,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 175000.0,
-        "max": 375000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-04T21:12:53.551",
-      "last_checked_at": "2026-12-07T15:23:39.087",
-      "apply_url": "https://jobs.ashbyhq.com/achira/b555c17a-789e-445c-95e4-dd1ebf83f0d6",
-      "job_url": "https://jobsglitch.com/jobs/6b134ac5b55cab6e80118638",
       "source": "ashby"
     },
     {
@@ -707,7 +2003,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T20:15:48.468",
-      "last_checked_at": "2026-12-07T02:37:41.677",
+      "last_checked_at": "2026-12-08T10:38:01.661",
       "apply_url": "https://jobs.ashbyhq.com/clubhouse/710b4ede-4f87-422c-9e2a-85c34b3d82bb",
       "job_url": "https://jobsglitch.com/jobs/6b135c9fb55cab6e8016a1e1",
       "source": "ashby"
@@ -735,7 +2031,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T20:11:07.940",
-      "last_checked_at": "2026-12-07T14:11:17.370",
+      "last_checked_at": "2026-12-08T06:11:41.977",
       "apply_url": "https://jobs.ashbyhq.com/maintainx/289ce763-d023-4829-acbe-9b07d5fcc4f2",
       "job_url": "https://jobsglitch.com/jobs/6b135b89b55cab6e80163057",
       "source": "ashby"
@@ -762,7 +2058,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T19:58:20.000",
-      "last_checked_at": "2026-12-07T13:40:57.215",
+      "last_checked_at": "2026-12-08T05:41:26.789",
       "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8446994",
       "job_url": "https://jobsglitch.com/jobs/6b13235358a48a42197d71ff",
       "source": "greenhouse"
@@ -790,7 +2086,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T19:31:08.094",
-      "last_checked_at": "2026-12-07T14:36:37.749",
+      "last_checked_at": "2026-12-08T03:37:20.383",
       "apply_url": "https://jobs.ashbyhq.com/Crusoe/77fd5b64-e64a-4620-a115-fadf37f25e89",
       "job_url": "https://jobsglitch.com/jobs/6b135ee0b55cab6e80174623",
       "source": "ashby"
@@ -817,37 +2113,10 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T19:16:17.000",
-      "last_checked_at": "2026-12-07T09:53:29.388",
+      "last_checked_at": "2026-12-08T11:55:27.166",
       "apply_url": "https://www.okta.com/company/careers/opportunity/8440095?gh_jid=8440095",
       "job_url": "https://jobsglitch.com/jobs/6b1318cf58a48a421979ff60",
       "source": "greenhouse"
-    },
-    {
-      "id": "6b1314de58a48a421978ee02",
-      "company": "Google",
-      "title": "Senior Software Engineer, AI/ML GenAI, Google Ads",
-      "locations": [
-        "Mountain View, CA, USA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 174000,
-        "annual_max": 252000,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 174000.0,
-        "max": 252000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-04T19:07:17.000",
-      "last_checked_at": "2026-12-07T10:47:57.696",
-      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/77965803986526918-senior-software-engineer-ai-ml-genai-google-ads",
-      "job_url": "https://jobsglitch.com/jobs/6b1314de58a48a421978ee02",
-      "source": "google"
     },
     {
       "id": "6b133142b55cab6e800a9a6b",
@@ -871,7 +2140,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T19:05:59.000",
-      "last_checked_at": "2026-12-07T09:40:29.197",
+      "last_checked_at": "2026-12-08T15:26:24.747",
       "apply_url": "https://www.zoominfo.com/careers?gh_jid=8963296002",
       "job_url": "https://jobsglitch.com/jobs/6b133142b55cab6e800a9a6b",
       "source": "greenhouse"
@@ -898,7 +2167,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T19:05:34.000",
-      "last_checked_at": "2026-12-07T13:12:57.973",
+      "last_checked_at": "2026-12-08T05:13:13.721",
       "apply_url": "https://job-boards.greenhouse.io/simplesense/jobs/4532350009",
       "job_url": "https://jobsglitch.com/jobs/6b13107258a48a421976f333",
       "source": "greenhouse"
@@ -925,7 +2194,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T18:46:50.000",
-      "last_checked_at": "2026-12-07T14:05:05.247",
+      "last_checked_at": "2026-12-08T14:10:32.811",
       "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352871",
       "job_url": "https://jobsglitch.com/jobs/6b135f2fb55cab6e8017563d",
       "source": "oracle_hcm"
@@ -952,7 +2221,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T18:44:00.000",
-      "last_checked_at": "2026-12-07T03:35:44.729",
+      "last_checked_at": "2026-12-08T11:36:14.524",
       "apply_url": "https://job-boards.greenhouse.io/twitch/jobs/8971851002",
       "job_url": "https://jobsglitch.com/jobs/6b134fc7b55cab6e8012cfb0",
       "source": "greenhouse"
@@ -979,7 +2248,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T18:26:57.166",
-      "last_checked_at": "2026-12-07T10:39:59.500",
+      "last_checked_at": "2026-12-08T16:15:22.240",
       "apply_url": "https://jobs.lever.co/dnb/b40454c3-afba-4c9e-86be-db95f02809dd",
       "job_url": "https://jobsglitch.com/jobs/6b132adc58a48a42197fe82b",
       "source": "lever"
@@ -1006,7 +2275,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T18:24:19.434",
-      "last_checked_at": "2026-12-07T08:02:51.320",
+      "last_checked_at": "2026-12-08T10:51:36.689",
       "apply_url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000165306934--senior-infrastructure-engineer-ai-ml-penguin-random-house-open-to-remote-",
       "job_url": "https://jobsglitch.com/jobs/6b131edf58a48a42197c0c0e",
       "source": "smartrecruiters"
@@ -1034,7 +2303,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T17:52:58.000",
-      "last_checked_at": "2026-12-07T08:03:36.090",
+      "last_checked_at": "2026-12-08T08:09:01.200",
       "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352867",
       "job_url": "https://jobsglitch.com/jobs/6b13b40c0f261a7383fa8e1a",
       "source": "oracle_hcm"
@@ -1061,7 +2330,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T17:40:37.678",
-      "last_checked_at": "2026-12-07T07:12:05.623",
+      "last_checked_at": "2026-12-08T07:12:41.770",
       "apply_url": "https://gliacelltechnologies.applytojob.com/apply/IWL2s5YpUl/Artificial-Intelligence-AI-Engineer-Partial-Telework",
       "job_url": "https://jobsglitch.com/jobs/6b12fb1558a48a42196f7ff0",
       "source": "jazzhr"
@@ -1088,7 +2357,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T17:36:58.000",
-      "last_checked_at": "2026-12-07T12:13:03.428",
+      "last_checked_at": "2026-12-08T16:04:46.933",
       "apply_url": "https://job-boards.greenhouse.io/deliveroo/jobs/8446881",
       "job_url": "https://jobsglitch.com/jobs/6b1311f158a48a421977b056",
       "source": "greenhouse"
@@ -1116,7 +2385,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T17:30:41.361",
-      "last_checked_at": "2026-12-07T14:57:06.550",
+      "last_checked_at": "2026-12-08T03:57:18.757",
       "apply_url": "https://jobs.ashbyhq.com/imprint/64835bda-b570-4800-a288-1b9821d55a06",
       "job_url": "https://jobsglitch.com/jobs/6b1301ae58a48a42197131bd",
       "source": "ashby"
@@ -1143,7 +2412,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T17:21:30.000",
-      "last_checked_at": "2026-12-07T12:13:03.428",
+      "last_checked_at": "2026-12-08T16:04:46.933",
       "apply_url": "https://job-boards.greenhouse.io/deliveroo/jobs/8446872",
       "job_url": "https://jobsglitch.com/jobs/6b1311f158a48a421977b057",
       "source": "greenhouse"
@@ -1170,7 +2439,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T17:09:03.000",
-      "last_checked_at": "2026-12-07T10:40:11.314",
+      "last_checked_at": "2026-12-08T16:18:27.061",
       "apply_url": "https://job-boards.greenhouse.io/amn/jobs/4534624009",
       "job_url": "https://jobsglitch.com/jobs/6b132d28b55cab6e80094175",
       "source": "greenhouse"
@@ -1197,7 +2466,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T17:09:02.000",
-      "last_checked_at": "2026-12-07T05:44:17.249",
+      "last_checked_at": "2026-12-08T11:30:31.596",
       "apply_url": "https://job-boards.greenhouse.io/arco/jobs/4534578009",
       "job_url": "https://jobsglitch.com/jobs/6b13191658a48a42197a1dea",
       "source": "greenhouse"
@@ -1224,7 +2493,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T17:00:58.814",
-      "last_checked_at": "2026-12-07T08:04:14.943",
+      "last_checked_at": "2026-12-08T13:50:09.850",
       "apply_url": "https://jobs.ashbyhq.com/sailorhealth/4f194920-2779-4cff-b121-40860c2674c2",
       "job_url": "https://jobsglitch.com/jobs/6b1318e858a48a42197a0aae",
       "source": "ashby"
@@ -1251,7 +2520,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T16:17:03.000",
-      "last_checked_at": "2026-12-07T10:41:09.490",
+      "last_checked_at": "2026-12-08T16:19:47.062",
       "apply_url": "https://www.klaviyo.com/careers/jobs/8215589003?gh_jid=8215589003",
       "job_url": "https://jobsglitch.com/jobs/6b132a5c58a48a42197fbf48",
       "source": "greenhouse"
@@ -1278,7 +2547,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T16:07:56.000",
-      "last_checked_at": "2026-12-07T12:30:29.886",
+      "last_checked_at": "2026-12-08T04:30:50.859",
       "apply_url": "https://job-boards.greenhouse.io/newtonresearch/jobs/5502221008",
       "job_url": "https://jobsglitch.com/jobs/6b1353d9b55cab6e8013f3a0",
       "source": "greenhouse"
@@ -1305,7 +2574,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T15:24:54.297",
-      "last_checked_at": "2026-12-07T09:21:44.900",
+      "last_checked_at": "2026-12-08T13:52:08.894",
       "apply_url": "https://jobs.ashbyhq.com/vinci/03f8a040-eb29-4fde-9a27-b5b409978325",
       "job_url": "https://jobsglitch.com/jobs/6b12e31e58a48a421967ddce",
       "source": "ashby"
@@ -1332,7 +2601,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T15:23:39.652",
-      "last_checked_at": "2026-12-07T09:21:44.900",
+      "last_checked_at": "2026-12-08T13:52:08.894",
       "apply_url": "https://jobs.ashbyhq.com/vinci/93b2e37e-075a-4a35-9c83-d61fba486e32",
       "job_url": "https://jobsglitch.com/jobs/6b12e31e58a48a421967ddca",
       "source": "ashby"
@@ -1359,7 +2628,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T15:23:00.320",
-      "last_checked_at": "2026-12-07T09:21:44.900",
+      "last_checked_at": "2026-12-08T13:52:08.894",
       "apply_url": "https://jobs.ashbyhq.com/vinci/e90d8a3a-8f05-493f-a8c0-81c27744ca6a",
       "job_url": "https://jobsglitch.com/jobs/6b12e31e58a48a421967ddc8",
       "source": "ashby"
@@ -1386,7 +2655,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T15:22:17.462",
-      "last_checked_at": "2026-12-07T09:21:44.900",
+      "last_checked_at": "2026-12-08T13:52:08.894",
       "apply_url": "https://jobs.ashbyhq.com/vinci/41e2acaa-59cb-4537-baab-dfc24cdf5ef0",
       "job_url": "https://jobsglitch.com/jobs/6b12e31e58a48a421967ddc6",
       "source": "ashby"
@@ -1413,7 +2682,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T13:47:31.000",
-      "last_checked_at": "2026-12-07T06:57:31.263",
+      "last_checked_at": "2026-12-08T09:11:05.477",
       "apply_url": "https://www.datavant.com/about/careers/open-roles/job?gh_jid=5481046008",
       "job_url": "https://jobsglitch.com/jobs/6b12ea3958a48a42196a34d2",
       "source": "greenhouse"
@@ -1440,91 +2709,10 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T13:03:31.000",
-      "last_checked_at": "2026-12-07T05:44:51.241",
+      "last_checked_at": "2026-12-08T10:15:30.927",
       "apply_url": "https://www.housecallpro.com/careers/open-positions/?gh_jid=6280626004",
       "job_url": "https://jobsglitch.com/jobs/6b131ad358a48a42197ac1ce",
       "source": "greenhouse"
-    },
-    {
-      "id": "6b12bae3606a0fc880fb4799",
-      "company": "Google",
-      "title": "Staff Software Engineer, Gemini",
-      "locations": [
-        "Mountain View, CA, USA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 207000,
-        "annual_max": 300000,
-        "currency": "USD",
-        "band": "200k+",
-        "min": 207000.0,
-        "max": 300000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-04T12:07:13.000",
-      "last_checked_at": "2026-12-07T17:09:16.067",
-      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/111403464415683270-staff-software-engineer-gemini",
-      "job_url": "https://jobsglitch.com/jobs/6b12bae3606a0fc880fb4799",
-      "source": "google"
-    },
-    {
-      "id": "6b12ba90606a0fc880fb295f",
-      "company": "Google",
-      "title": "Staff Software Engineer, Performance",
-      "locations": [
-        "Kirkland, WA, USA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 207000,
-        "annual_max": 300000,
-        "currency": "USD",
-        "band": "200k+",
-        "min": 207000.0,
-        "max": 300000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-04T11:36:53.000",
-      "last_checked_at": "2026-12-07T17:09:16.067",
-      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/88754624395125446-staff-software-engineer-performance",
-      "job_url": "https://jobsglitch.com/jobs/6b12ba90606a0fc880fb295f",
-      "source": "google"
-    },
-    {
-      "id": "6b129c74606a0fc880f1c69d",
-      "company": "Google",
-      "title": "Staff Software Engineer, Engineering Productivity, Google Cloud Business Platform",
-      "locations": [
-        "Sunnyvale, CA, USA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 207000,
-        "annual_max": 300000,
-        "currency": "USD",
-        "band": "200k+",
-        "min": 207000.0,
-        "max": 300000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-04T10:38:08.000",
-      "last_checked_at": "2026-12-07T15:00:08.989",
-      "apply_url": "https://www.google.com/about/careers/applications/jobs/results/139428366540251846-staff-software-engineer-engineering-productivity-google-cloud-business-platform",
-      "job_url": "https://jobsglitch.com/jobs/6b129c74606a0fc880f1c69d",
-      "source": "google"
     },
     {
       "id": "6b129c9c606a0fc880f1cee3",
@@ -1548,7 +2736,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T09:07:35.000",
-      "last_checked_at": "2026-12-07T11:10:15.886",
+      "last_checked_at": "2026-12-08T11:22:19.739",
       "apply_url": "https://boards.greenhouse.io/coupanginternal/jobs/8444590?gh_jid=8444590",
       "job_url": "https://jobsglitch.com/jobs/6b129c9c606a0fc880f1cee3",
       "source": "greenhouse"
@@ -1575,7 +2763,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T09:04:04.319",
-      "last_checked_at": "2026-12-07T17:09:08.158",
+      "last_checked_at": "2026-12-08T09:55:10.255",
       "apply_url": "https://join.com/companies/ant-tech/17012143-ml-ops-engineer-real-time-fraud-and-payments-infrastructure",
       "job_url": "https://jobsglitch.com/jobs/6b12a0ec606a0fc880f3e8c8",
       "source": "join_com"
@@ -1603,7 +2791,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T09:03:17.000",
-      "last_checked_at": "2026-12-07T09:51:13.511",
+      "last_checked_at": "2026-12-08T11:22:01.687",
       "apply_url": "https://www.coupang.jobs/en/jobs/?gh_jid=8445746",
       "job_url": "https://jobsglitch.com/jobs/6b1289768a6687c231b6488f",
       "source": "greenhouse"
@@ -1630,7 +2818,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T08:00:00.000",
-      "last_checked_at": "2026-12-07T02:24:03.642",
+      "last_checked_at": "2026-12-08T02:24:09.097",
       "apply_url": "https://careers.aflac.com/job/Principal-Platform-Engineer-GA/1442423700/",
       "job_url": "https://jobsglitch.com/jobs/6b12b86f606a0fc880fa983d",
       "source": "successfactors"
@@ -1657,7 +2845,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T03:42:17.000",
-      "last_checked_at": "2026-12-07T05:50:19.234",
+      "last_checked_at": "2026-12-08T06:54:54.610",
       "apply_url": "https://www.coupang.jobs/en/jobs/?gh_jid=8439983",
       "job_url": "https://jobsglitch.com/jobs/6b1250fe8a6687c231a34c48",
       "source": "greenhouse"
@@ -1684,7 +2872,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T00:53:59.585",
-      "last_checked_at": "2026-12-07T15:21:42.995",
+      "last_checked_at": "2026-12-08T07:22:00.834",
       "apply_url": "https://jobs.lever.co/compstak/e21408be-9973-4978-84e7-e165ea0755dc",
       "job_url": "https://jobsglitch.com/jobs/6b122dda8a6687c231979867",
       "source": "lever"
@@ -1711,7 +2899,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T00:53:48.000",
-      "last_checked_at": "2026-12-07T13:12:38.184",
+      "last_checked_at": "2026-12-08T05:12:54.764",
       "apply_url": "https://www.thorn.org/careers/application/?gh_jid=8971746002",
       "job_url": "https://jobsglitch.com/jobs/6b122f558a6687c2319881d7",
       "source": "greenhouse"
@@ -1738,7 +2926,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T00:49:06.000",
-      "last_checked_at": "2026-12-07T08:18:10.782",
+      "last_checked_at": "2026-12-08T09:27:58.312",
       "apply_url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75244",
       "job_url": "https://jobsglitch.com/jobs/6b1216ea0cd1cf477edaae8e",
       "source": "oracle_hcm"
@@ -1765,7 +2953,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T00:19:34.031",
-      "last_checked_at": "2026-12-07T13:47:32.241",
+      "last_checked_at": "2026-12-08T05:47:35.269",
       "apply_url": "https://jobs.ashbyhq.com/reframesystems/8d8d60c9-7770-431b-9cf2-3899663a8efd",
       "job_url": "https://jobsglitch.com/jobs/6b12105a0cd1cf477ed85dbe",
       "source": "ashby"
@@ -1792,7 +2980,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T00:18:06.650",
-      "last_checked_at": "2026-12-07T04:19:55.935",
+      "last_checked_at": "2026-12-08T12:20:25.598",
       "apply_url": "https://jobs.ashbyhq.com/docker/52759c8b-3fe0-443c-a592-d8a9c0f5d59e",
       "job_url": "https://jobsglitch.com/jobs/6b1252f68a6687c231a3db7f",
       "source": "ashby"
@@ -1819,7 +3007,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T00:13:48.882",
-      "last_checked_at": "2026-12-07T06:36:15.327",
+      "last_checked_at": "2026-12-08T14:36:41.284",
       "apply_url": "https://jobs.ashbyhq.com/DatologyAI/c64f9ea8-0943-476d-aabd-7998d1bd76ae",
       "job_url": "https://jobsglitch.com/jobs/6b123d158a6687c2319cb50c",
       "source": "ashby"
@@ -1846,7 +3034,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T00:00:00.000",
-      "last_checked_at": "2026-12-07T06:33:51.596",
+      "last_checked_at": "2026-12-08T06:43:27.091",
       "apply_url": "https://careers.walmart.com/us/en/jobs/R-2726910",
       "job_url": "https://jobsglitch.com/jobs/6b14ff4be47e65238aa9c75c",
       "source": "walmart"
@@ -1877,6 +3065,33 @@
       "apply_url": "https://lennar.wd1.myworkdayjobs.com/Lennar_Jobs/job/Richmond-VA---Virtual/Staff-Software-Engineer--Plan-Intelligence_R26_0000004996",
       "job_url": "https://jobsglitch.com/jobs/6b12fe9b58a48a4219704fbf",
       "source": "workday"
+    },
+    {
+      "id": "6b1682c1e47e65238a1bbe54",
+      "company": "Halo Industries, Inc.",
+      "title": "Staff Equipment Control Software Engineer (Python)",
+      "locations": [
+        "Santa Clara, California, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 197000,
+        "annual_max": 247000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 197000.0,
+        "max": 247000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-04T00:00:00.000",
+      "last_checked_at": "2026-12-08T08:34:59.000",
+      "apply_url": "https://apply.workable.com/j/4973069BD6",
+      "job_url": "https://jobsglitch.com/jobs/6b1682c1e47e65238a1bbe54",
+      "source": "workable"
     },
     {
       "id": "6b13fd7b725b5aba2e59500d",
@@ -2096,6 +3311,33 @@
       "source": "workday"
     },
     {
+      "id": "6b135f7eb55cab6e801764cf",
+      "company": "Netflix",
+      "title": "Software Engineer – Model Development and Management, AI Platform",
+      "locations": [
+        "Remote, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 500000,
+        "annual_max": 860000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 500000.0,
+        "max": 860000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-04T00:00:00.000",
+      "last_checked_at": "2026-12-07T23:19:49.991",
+      "apply_url": "https://explore.jobs.netflix.net/careers/job/790319899435?microsite=netflix.com",
+      "job_url": "https://jobsglitch.com/jobs/6b135f7eb55cab6e801764cf",
+      "source": "eightfold"
+    },
+    {
       "id": "6b13532cb55cab6e8013b255",
       "company": "Centene",
       "title": "Senior Agentic AI Engineer/Developer",
@@ -2125,33 +3367,6 @@
       "source": "workday"
     },
     {
-      "id": "6b135f7eb55cab6e801764cf",
-      "company": "Netflix",
-      "title": "Software Engineer – Model Development and Management, AI Platform",
-      "locations": [
-        "Remote, United States"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": true,
-      "salary": {
-        "annual_min": 500000,
-        "annual_max": 860000,
-        "currency": "USD",
-        "band": "200k+",
-        "min": 500000.0,
-        "max": 860000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-04T00:00:00.000",
-      "last_checked_at": "2026-12-07T10:03:11.243",
-      "apply_url": "https://explore.jobs.netflix.net/careers/job/790319899435?microsite=netflix.com",
-      "job_url": "https://jobsglitch.com/jobs/6b135f7eb55cab6e801764cf",
-      "source": "eightfold"
-    },
-    {
       "id": "6b12634f8a6687c231a98740",
       "company": "Amazon.com Services LLC",
       "title": "Software Development Engineer, Trust CX AI Innovation and Policies",
@@ -2173,7 +3388,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T00:00:00.000",
-      "last_checked_at": "2026-12-07T01:47:38.771",
+      "last_checked_at": "2026-12-08T11:24:31.797",
       "apply_url": "https://www.amazon.jobs/en/jobs/10620733/software-development-engineer-trust-cx-ai-innovation-and-policies",
       "job_url": "https://jobsglitch.com/jobs/6b12634f8a6687c231a98740",
       "source": "amazon"
@@ -2200,7 +3415,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T00:00:00.000",
-      "last_checked_at": "2026-12-07T01:47:38.771",
+      "last_checked_at": "2026-12-08T11:24:31.797",
       "apply_url": "https://www.amazon.jobs/en/jobs/10620667/applied-scientist-fauna",
       "job_url": "https://jobsglitch.com/jobs/6b12286c8a6687c23195f408",
       "source": "amazon"
@@ -2227,7 +3442,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T00:00:00.000",
-      "last_checked_at": "2026-12-07T01:47:38.771",
+      "last_checked_at": "2026-12-08T11:24:31.797",
       "apply_url": "https://www.amazon.jobs/en/jobs/10620894/applied-scientist-iii-amz9898360",
       "job_url": "https://jobsglitch.com/jobs/6b12f64b58a48a42196dc1bc",
       "source": "amazon"
@@ -2254,7 +3469,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T00:00:00.000",
-      "last_checked_at": "2026-12-07T01:47:38.771",
+      "last_checked_at": "2026-12-08T11:24:31.797",
       "apply_url": "https://www.amazon.jobs/en/jobs/10621352/applied-scientist-automated-vehicle-testing",
       "job_url": "https://jobsglitch.com/jobs/6b13145b58a48a421978bfab",
       "source": "amazon"
@@ -2281,7 +3496,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-04T00:00:00.000",
-      "last_checked_at": "2026-12-07T01:47:38.771",
+      "last_checked_at": "2026-12-08T11:24:31.797",
       "apply_url": "https://www.amazon.jobs/en/jobs/10619635/applied-scientist-iii-aws-continuum",
       "job_url": "https://jobsglitch.com/jobs/6b12f69058a48a42196dd9e3",
       "source": "amazon"
@@ -2310,7 +3525,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T23:40:20.087",
-      "last_checked_at": "2026-12-07T02:07:21.830",
+      "last_checked_at": "2026-12-08T02:07:28.211",
       "apply_url": "https://jobs.gem.com/linktree/am9icG9zdDqirLhkyw1xQrbFPocIiAul",
       "job_url": "https://jobsglitch.com/jobs/6b123ea78a6687c2319d4c4e",
       "source": "gem"
@@ -2337,7 +3552,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T23:07:48.071",
-      "last_checked_at": "2026-12-07T08:03:49.928",
+      "last_checked_at": "2026-12-08T13:42:18.814",
       "apply_url": "https://jobs.ashbyhq.com/poshmark/2655e8ca-b0d3-4b3e-987f-0e83b915ef8c",
       "job_url": "https://jobsglitch.com/jobs/6b121d020cd1cf477edcd121",
       "source": "ashby"
@@ -2364,7 +3579,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T22:30:37.000",
-      "last_checked_at": "2026-12-07T03:31:47.012",
+      "last_checked_at": "2026-12-08T09:21:34.016",
       "apply_url": "https://job-boards.greenhouse.io/artefactlinkedin/jobs/8971735002",
       "job_url": "https://jobsglitch.com/jobs/6b12029a0cd1cf477ed45ab8",
       "source": "greenhouse"
@@ -2391,7 +3606,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T22:29:06.608",
-      "last_checked_at": "2026-12-07T07:37:07.007",
+      "last_checked_at": "2026-12-08T12:07:25.470",
       "apply_url": "https://jobs.ashbyhq.com/black-forest-labs/78d05e87-8200-4916-b616-6d67ee677012",
       "job_url": "https://jobsglitch.com/jobs/6b122e1d8a6687c23197bdea",
       "source": "ashby"
@@ -2418,7 +3633,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T22:27:49.000",
-      "last_checked_at": "2026-12-07T11:08:05.671",
+      "last_checked_at": "2026-12-08T11:12:08.783",
       "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5256470007",
       "job_url": "https://jobsglitch.com/jobs/6b11f34e0cd1cf477ed02a9f",
       "source": "greenhouse"
@@ -2445,7 +3660,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T22:24:05.000",
-      "last_checked_at": "2026-12-07T11:08:05.671",
+      "last_checked_at": "2026-12-08T11:12:08.783",
       "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5113110007",
       "job_url": "https://jobsglitch.com/jobs/6b11f34e0cd1cf477ed02aa2",
       "source": "greenhouse"
@@ -2472,7 +3687,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T22:20:34.073",
-      "last_checked_at": "2026-12-07T04:49:21.499",
+      "last_checked_at": "2026-12-08T09:50:02.484",
       "apply_url": "https://jobs.ashbyhq.com/illumio/cd2e61cb-0e20-409c-a1b3-049c8c306ca1",
       "job_url": "https://jobsglitch.com/jobs/6b1240af8a6687c2319de169",
       "source": "ashby"
@@ -2499,7 +3714,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T22:09:39.000",
-      "last_checked_at": "2026-12-07T10:32:37.982",
+      "last_checked_at": "2026-12-08T11:48:05.569",
       "apply_url": "https://www.bill.com/job?6269302004&gh_jid=6269302004",
       "job_url": "https://jobsglitch.com/jobs/6b1247518a6687c2319fd2d8",
       "source": "greenhouse"
@@ -2526,7 +3741,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T21:59:18.403",
-      "last_checked_at": "2026-12-07T09:47:47.049",
+      "last_checked_at": "2026-12-08T01:47:57.898",
       "apply_url": "https://jobs.lever.co/hhaexchange/d9e0471a-1319-42fc-bdfa-e2ed9f7eae01",
       "job_url": "https://jobsglitch.com/jobs/6b11ff990cd1cf477ed39814",
       "source": "lever"
@@ -2553,7 +3768,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T21:40:12.000",
-      "last_checked_at": "2026-12-07T02:30:52.555",
+      "last_checked_at": "2026-12-08T07:31:21.413",
       "apply_url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8971641002",
       "job_url": "https://jobsglitch.com/jobs/6b11e645fb3d8cb5d305726d",
       "source": "greenhouse"
@@ -2580,7 +3795,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T21:17:21.000",
-      "last_checked_at": "2026-12-07T07:34:59.404",
+      "last_checked_at": "2026-12-08T12:35:46.721",
       "apply_url": "https://job-boards.greenhouse.io/onetrust/jobs/8303520",
       "job_url": "https://jobsglitch.com/jobs/6b121faf8a6687c231933b1a",
       "source": "greenhouse"
@@ -2607,7 +3822,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T21:05:23.000",
-      "last_checked_at": "2026-12-07T09:00:49.568",
+      "last_checked_at": "2026-12-08T16:25:11.478",
       "apply_url": "https://coreweave.com/careers/job?4731675006&board=coreweave&gh_jid=4731675006",
       "job_url": "https://jobsglitch.com/jobs/6b1213360cd1cf477ed9712b",
       "source": "greenhouse"
@@ -2634,7 +3849,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T20:49:11.000",
-      "last_checked_at": "2026-12-07T05:20:19.978",
+      "last_checked_at": "2026-12-08T07:02:19.164",
       "apply_url": "https://job-boards.greenhouse.io/pingidentity/jobs/8950701002",
       "job_url": "https://jobsglitch.com/jobs/6b11f7950cd1cf477ed15bd7",
       "source": "greenhouse"
@@ -2661,7 +3876,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T20:39:18.586",
-      "last_checked_at": "2026-12-07T10:15:39.050",
+      "last_checked_at": "2026-12-08T11:44:15.322",
       "apply_url": "https://jobs.smartrecruiters.com/LinkedIn3/744000165126239-senior-staff-software-engineer-trust-engineering",
       "job_url": "https://jobsglitch.com/jobs/6b11e47afb3d8cb5d305066a",
       "source": "smartrecruiters"
@@ -2688,7 +3903,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T20:16:49.000",
-      "last_checked_at": "2026-12-07T04:51:22.277",
+      "last_checked_at": "2026-12-08T09:52:00.741",
       "apply_url": "https://job-boards.greenhouse.io/figureai/jobs/4733823006",
       "job_url": "https://jobsglitch.com/jobs/6b121bc20cd1cf477edc6ded",
       "source": "greenhouse"
@@ -2713,7 +3928,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T19:56:14.000",
-      "last_checked_at": "2026-12-07T15:34:51.682",
+      "last_checked_at": "2026-12-08T07:35:11.178",
       "apply_url": "https://boards.greenhouse.io/honor/jobs/8971300002?gh_jid=8971300002",
       "job_url": "https://jobsglitch.com/jobs/6b11cde0fb3d8cb5d3febf24",
       "source": "greenhouse"
@@ -2740,7 +3955,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T18:46:01.000",
-      "last_checked_at": "2026-12-07T12:30:35.775",
+      "last_checked_at": "2026-12-08T15:52:35.993",
       "apply_url": "https://careers.airbnb.com/positions/8443252?gh_jid=8443252",
       "job_url": "https://jobsglitch.com/jobs/6b11ba00fb3d8cb5d3f70830",
       "source": "greenhouse"
@@ -2767,7 +3982,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T18:40:27.000",
-      "last_checked_at": "2026-12-07T09:00:49.568",
+      "last_checked_at": "2026-12-08T16:25:11.478",
       "apply_url": "https://coreweave.com/careers/job?4732325006&board=coreweave&gh_jid=4732325006",
       "job_url": "https://jobsglitch.com/jobs/6b11cf22fb3d8cb5d3ff2229",
       "source": "greenhouse"
@@ -2794,7 +4009,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T17:40:47.000",
-      "last_checked_at": "2026-12-07T10:47:57.696",
+      "last_checked_at": "2026-12-08T12:13:28.612",
       "apply_url": "https://www.google.com/about/careers/applications/jobs/results/141754452108288710-senior-software-engineer-ai-ml-genai-youtube",
       "job_url": "https://jobsglitch.com/jobs/6b11c4d0fb3d8cb5d3fc2572",
       "source": "google"
@@ -2823,7 +4038,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T17:29:32.382",
-      "last_checked_at": "2026-12-07T11:54:50.217",
+      "last_checked_at": "2026-12-08T00:55:07.020",
       "apply_url": "https://jobs.ashbyhq.com/Perplexity/b36dddf5-83e6-465a-8009-01c32e284c44",
       "job_url": "https://jobsglitch.com/jobs/6b12130a0cd1cf477ed954b1",
       "source": "ashby"
@@ -2850,7 +4065,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T17:22:51.647",
-      "last_checked_at": "2026-12-07T14:45:38.034",
+      "last_checked_at": "2026-12-08T03:57:19.314",
       "apply_url": "https://jobs.ashbyhq.com/gen-digital/fa2a945a-081c-4b03-898e-414294496146",
       "job_url": "https://jobsglitch.com/jobs/6b11a8defb3d8cb5d3f2291e",
       "source": "ashby"
@@ -2875,7 +4090,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T17:21:02.570",
-      "last_checked_at": "2026-12-07T09:39:58.392",
+      "last_checked_at": "2026-12-08T09:40:01.655",
       "apply_url": "https://ats.rippling.com/hammerspace/jobs/e6be038f-f538-4e3a-8424-38942db7a83d",
       "job_url": "https://jobsglitch.com/jobs/6b1288b88a6687c231b606b7",
       "source": "rippling"
@@ -2902,7 +4117,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T17:00:47.477",
-      "last_checked_at": "2026-12-07T14:45:38.034",
+      "last_checked_at": "2026-12-08T03:57:19.314",
       "apply_url": "https://jobs.ashbyhq.com/gen-digital/a5602d38-4238-41a5-aed2-e7a92389b329",
       "job_url": "https://jobsglitch.com/jobs/6b11a8defb3d8cb5d3f2292d",
       "source": "ashby"
@@ -2932,7 +4147,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T16:42:53.000",
-      "last_checked_at": "2026-12-07T13:36:31.280",
+      "last_checked_at": "2026-12-08T02:36:47.851",
       "apply_url": "https://job-boards.greenhouse.io/xometry/jobs/5316034007",
       "job_url": "https://jobsglitch.com/jobs/6b11c6adfb3d8cb5d3fc9c20",
       "source": "greenhouse"
@@ -2959,7 +4174,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T16:21:34.740",
-      "last_checked_at": "2026-12-07T10:36:47.425",
+      "last_checked_at": "2026-12-08T15:37:14.644",
       "apply_url": "https://jobs.ashbyhq.com/pebl/58b92303-cfe0-458d-b7da-b2109dcb4cb1",
       "job_url": "https://jobsglitch.com/jobs/6b119963fb3d8cb5d3ed2931",
       "source": "ashby"
@@ -2986,7 +4201,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T16:09:14.000",
-      "last_checked_at": "2026-12-07T12:05:30.523",
+      "last_checked_at": "2026-12-08T04:05:49.276",
       "apply_url": "https://job-boards.greenhouse.io/maymobility/jobs/8970665002",
       "job_url": "https://jobsglitch.com/jobs/6b11ad37fb3d8cb5d3f3537d",
       "source": "greenhouse"
@@ -3013,7 +4228,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T16:03:49.000",
-      "last_checked_at": "2026-12-07T09:00:33.674",
+      "last_checked_at": "2026-12-08T14:31:20.646",
       "apply_url": "https://job-boards.greenhouse.io/sage49/jobs/6279586004",
       "job_url": "https://jobsglitch.com/jobs/6b11f44b0cd1cf477ed06fd2",
       "source": "greenhouse"
@@ -3042,7 +4257,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T15:53:08.000",
-      "last_checked_at": "2026-12-07T12:35:39.216",
+      "last_checked_at": "2026-12-08T01:35:58.098",
       "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5316022007",
       "job_url": "https://jobsglitch.com/jobs/6b11aefbfb3d8cb5d3f3d857",
       "source": "greenhouse"
@@ -3069,36 +4284,9 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T15:52:04.000",
-      "last_checked_at": "2026-12-07T05:10:27.202",
+      "last_checked_at": "2026-12-08T13:10:57.247",
       "apply_url": "https://job-boards.greenhouse.io/numattechnologies/jobs/4760383005",
       "job_url": "https://jobsglitch.com/jobs/6b11be50fb3d8cb5d3f9719b",
-      "source": "greenhouse"
-    },
-    {
-      "id": "6b119d7efb3d8cb5d3ee7e0c",
-      "company": "WorldStrides",
-      "title": "Senior AI Engineer",
-      "locations": [
-        "United States"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 200000,
-        "annual_max": 225000,
-        "currency": "USD",
-        "band": "200k+",
-        "min": 200000.0,
-        "max": 225000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-03T15:36:57.000",
-      "last_checked_at": "2026-12-07T09:50:17.981",
-      "apply_url": "https://job-boards.greenhouse.io/world4822stri986des/jobs/5460395008",
-      "job_url": "https://jobsglitch.com/jobs/6b119d7efb3d8cb5d3ee7e0c",
       "source": "greenhouse"
     },
     {
@@ -3123,7 +4311,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T15:13:40.000",
-      "last_checked_at": "2026-12-07T07:27:21.119",
+      "last_checked_at": "2026-12-08T12:43:28.508",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8221931003",
       "job_url": "https://jobsglitch.com/jobs/6b11bb87fb3d8cb5d3f7d293",
       "source": "greenhouse"
@@ -3150,7 +4338,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T15:08:54.000",
-      "last_checked_at": "2026-12-07T07:27:21.119",
+      "last_checked_at": "2026-12-08T12:43:28.508",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8222366003",
       "job_url": "https://jobsglitch.com/jobs/6b11bb87fb3d8cb5d3f7d2d9",
       "source": "greenhouse"
@@ -3177,7 +4365,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T15:07:37.000",
-      "last_checked_at": "2026-12-07T10:47:57.696",
+      "last_checked_at": "2026-12-08T12:13:28.612",
       "apply_url": "https://www.google.com/about/careers/applications/jobs/results/135707687911334598-senior-staff-research-scientist-genai-multimodal-deepmind",
       "job_url": "https://jobsglitch.com/jobs/6b1189c263b36febd1be672a",
       "source": "google"
@@ -3204,7 +4392,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T15:02:32.000",
-      "last_checked_at": "2026-12-07T02:14:21.812",
+      "last_checked_at": "2026-12-08T09:37:49.480",
       "apply_url": "https://job-boards.greenhouse.io/recordedfuture/jobs/8966293002",
       "job_url": "https://jobsglitch.com/jobs/6b11af6afb3d8cb5d3f3f021",
       "source": "greenhouse"
@@ -3231,67 +4419,9 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T14:52:08.000",
-      "last_checked_at": "2026-12-07T13:29:28.119",
+      "last_checked_at": "2026-12-08T05:29:44.662",
       "apply_url": "https://job-boards.greenhouse.io/taskrabbit/jobs/8397124",
       "job_url": "https://jobsglitch.com/jobs/6b11d0e4fb3d8cb5d3ffb47d",
-      "source": "greenhouse"
-    },
-    {
-      "id": "6b11d51efb3d8cb5d300dfdc",
-      "company": "Privia Health",
-      "title": "AI Engineer",
-      "locations": [
-        "Remote, USA, United States"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": true,
-      "salary": {
-        "annual_min": 95000,
-        "annual_max": 110000,
-        "currency": "USD",
-        "band": "75k-100k",
-        "min": 95000.0,
-        "max": 110000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-03T13:39:51.288",
-      "last_checked_at": "2026-12-07T11:41:29.549",
-      "apply_url": "https://jobs.smartrecruiters.com/PriviaHealth/744000165043347-ai-engineer",
-      "job_url": "https://jobsglitch.com/jobs/6b11d51efb3d8cb5d300dfdc",
-      "source": "smartrecruiters"
-    },
-    {
-      "id": "6b118fc163b36febd1c033f3",
-      "company": "Exadel",
-      "title": "Senior AI Engineer",
-      "locations": [
-        "Bulgaria, Georgia, Poland, Romania, Uzbekistan"
-      ],
-      "countries": [
-        "Bulgaria",
-        "United States",
-        "Poland",
-        "Romania",
-        "Uzbekistan"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 120000,
-        "annual_max": 140000,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 120000.0,
-        "max": 140000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-03T13:25:40.000",
-      "last_checked_at": "2026-12-07T14:22:31.577",
-      "apply_url": "https://job-boards.greenhouse.io/externaljobboards/jobs/6279483004",
-      "job_url": "https://jobsglitch.com/jobs/6b118fc163b36febd1c033f3",
       "source": "greenhouse"
     },
     {
@@ -3320,7 +4450,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T13:24:33.000",
-      "last_checked_at": "2026-12-07T14:58:07.284",
+      "last_checked_at": "2026-12-08T03:58:19.194",
       "apply_url": "https://job-boards.greenhouse.io/exadelinc/jobs/6279391004",
       "job_url": "https://jobsglitch.com/jobs/6b11af0ffb3d8cb5d3f3dbf3",
       "source": "greenhouse"
@@ -3347,7 +4477,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T09:54:53.927",
-      "last_checked_at": "2026-12-07T03:22:54.296",
+      "last_checked_at": "2026-12-08T11:23:23.699",
       "apply_url": "https://jobs.ashbyhq.com/hoxhunt/253a366a-f053-4eeb-8988-59b6bad4e694",
       "job_url": "https://jobsglitch.com/jobs/6b119385fb3d8cb5d3eb28f3",
       "source": "ashby"
@@ -3374,7 +4504,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T06:15:43.870",
-      "last_checked_at": "2026-12-07T11:40:57.119",
+      "last_checked_at": "2026-12-08T15:22:41.416",
       "apply_url": "https://jobs.ashbyhq.com/openai/a984559b-a1b7-49d3-9610-8f9b84fac656",
       "job_url": "https://jobsglitch.com/jobs/6b110e8095371b7a83275cbf",
       "source": "ashby"
@@ -3401,7 +4531,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T05:00:00.000",
-      "last_checked_at": "2026-12-07T08:06:44.149",
+      "last_checked_at": "2026-12-08T08:06:48.766",
       "apply_url": "https://careers-quantumsky.icims.com/jobs/2274/machine-learning-and-ai-engineer/job",
       "job_url": "https://jobsglitch.com/jobs/6b123db08a6687c2319cfd08",
       "source": "icims"
@@ -3428,7 +4558,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T05:00:00.000",
-      "last_checked_at": "2026-12-07T11:19:10.054",
+      "last_checked_at": "2026-12-08T11:19:14.364",
       "apply_url": "https://careers-verticalscreen.icims.com/jobs/2981/ai-platform-engineer/job",
       "job_url": "https://jobsglitch.com/jobs/6b1274c78a6687c231af5818",
       "source": "icims"
@@ -3455,7 +4585,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T01:34:46.548",
-      "last_checked_at": "2026-12-07T14:56:28.386",
+      "last_checked_at": "2026-12-08T05:56:37.639",
       "apply_url": "https://tradingtechnologies.pinpointhq.com/en/postings/688436fe-7151-4de6-a585-e90e31baef54",
       "job_url": "https://jobsglitch.com/jobs/6b10c73610738c20900c3ccd",
       "source": "pinpoint"
@@ -3482,7 +4612,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T01:03:26.771",
-      "last_checked_at": "2026-12-07T09:40:36.081",
+      "last_checked_at": "2026-12-08T14:40:50.846",
       "apply_url": "https://jobs.ashbyhq.com/simspace-corporation/5daa568c-fc30-4665-890d-1ed5c87e9d44",
       "job_url": "https://jobsglitch.com/jobs/6b10f0ac10738c209019927a",
       "source": "ashby"
@@ -3507,7 +4637,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T00:58:43.975",
-      "last_checked_at": "2026-12-07T15:48:09.859",
+      "last_checked_at": "2026-12-08T04:48:21.645",
       "apply_url": "https://jobs.ashbyhq.com/mudflap/36e7b9c8-e551-4953-a4f0-23e841ea9d49",
       "job_url": "https://jobsglitch.com/jobs/6b10df0b10738c209014b31a",
       "source": "ashby"
@@ -3532,7 +4662,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T00:56:32.351",
-      "last_checked_at": "2026-12-07T02:54:32.716",
+      "last_checked_at": "2026-12-08T02:54:47.523",
       "apply_url": "https://ats.rippling.com/respondology-careers/jobs/15f34ecf-889c-4d91-ab49-a3aa37a141fc",
       "job_url": "https://jobsglitch.com/jobs/6b1177ca63b36febd1b7f3b9",
       "source": "rippling"
@@ -3562,7 +4692,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T00:35:14.860",
-      "last_checked_at": "2026-12-07T12:27:33.759",
+      "last_checked_at": "2026-12-08T01:27:58.988",
       "apply_url": "https://jobs.lever.co/zoox/1394e247-f0fe-47eb-bafd-f2e26ac50138",
       "job_url": "https://jobsglitch.com/jobs/6b10daf610738c209012a585",
       "source": "lever"
@@ -3589,7 +4719,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T00:34:44.542",
-      "last_checked_at": "2026-12-07T02:31:33.321",
+      "last_checked_at": "2026-12-08T10:32:01.668",
       "apply_url": "https://jobs.lever.co/brightmachines/19f36a1d-e42b-4f55-bfd5-9c4426b1d1fc",
       "job_url": "https://jobsglitch.com/jobs/6b11053e95371b7a8324f6a7",
       "source": "lever"
@@ -3619,7 +4749,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T00:29:16.546",
-      "last_checked_at": "2026-12-07T12:27:33.759",
+      "last_checked_at": "2026-12-08T01:27:58.988",
       "apply_url": "https://jobs.lever.co/zoox/d6b1e528-9f98-4058-933c-5db49ccccb08",
       "job_url": "https://jobsglitch.com/jobs/6b10daf510738c209012a583",
       "source": "lever"
@@ -3702,9 +4832,37 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T00:00:00.000",
-      "last_checked_at": "2026-12-07T13:15:49.364",
+      "last_checked_at": "2026-12-08T10:09:42.774",
       "apply_url": "https://apply.workable.com/j/0F022D01CE",
       "job_url": "https://jobsglitch.com/jobs/6b1204f30cd1cf477ed506eb",
+      "source": "workable"
+    },
+    {
+      "id": "6b161fcce47e65238afe8b20",
+      "company": "Skylight",
+      "title": "Senior or Staff Frontend Engineer - Growth",
+      "locations": [
+        "Remote",
+        "United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": true,
+      "salary": {
+        "annual_min": 180000,
+        "annual_max": 220000,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 180000.0,
+        "max": 220000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-03T00:00:00.000",
+      "last_checked_at": "2026-12-07T21:16:42.122",
+      "apply_url": "https://apply.workable.com/j/67A8458023",
+      "job_url": "https://jobsglitch.com/jobs/6b161fcce47e65238afe8b20",
       "source": "workable"
     },
     {
@@ -3756,37 +4914,10 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T00:00:00.000",
-      "last_checked_at": "2026-12-07T06:33:51.596",
+      "last_checked_at": "2026-12-08T06:43:27.091",
       "apply_url": "https://careers.walmart.com/us/en/jobs/R-2726482",
       "job_url": "https://jobsglitch.com/jobs/6b14ff4be47e65238aa9c769",
       "source": "walmart"
-    },
-    {
-      "id": "6b11c915fb3d8cb5d3fd4899",
-      "company": "Janssen Biotech, Inc. Legal Entity",
-      "title": "Lead AI Engineer –Semantic Data",
-      "locations": [
-        "Raritan, New Jersey, United States of America"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": false,
-      "salary": {
-        "annual_min": 96000,
-        "annual_max": 155250,
-        "currency": "USD",
-        "band": "75k-100k",
-        "min": 96000.0,
-        "max": 155250.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-03T00:00:00.000",
-      "last_checked_at": "2026-12-05T14:34:50.880",
-      "apply_url": "https://jj.wd5.myworkdayjobs.com/DisplacedEmployees/job/Raritan-New-Jersey-United-States-of-America/Lead-AI-Engineer--Semantic-Data_R-112314",
-      "job_url": "https://jobsglitch.com/jobs/6b11c915fb3d8cb5d3fd4899",
-      "source": "workday"
     },
     {
       "id": "6b11b78ffb3d8cb5d3f6346d",
@@ -3813,6 +4944,33 @@
       "last_checked_at": "2026-12-03T18:40:16.860",
       "apply_url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Raritan-New-Jersey-United-States-of-America/Lead-AI-Engineer--Semantic-Data_R-112314-1",
       "job_url": "https://jobsglitch.com/jobs/6b11b78ffb3d8cb5d3f6346d",
+      "source": "workday"
+    },
+    {
+      "id": "6b11c915fb3d8cb5d3fd4899",
+      "company": "Janssen Biotech, Inc. Legal Entity",
+      "title": "Lead AI Engineer –Semantic Data",
+      "locations": [
+        "Raritan, New Jersey, United States of America"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 96000,
+        "annual_max": 155250,
+        "currency": "USD",
+        "band": "75k-100k",
+        "min": 96000.0,
+        "max": 155250.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-03T00:00:00.000",
+      "last_checked_at": "2026-12-05T14:34:50.880",
+      "apply_url": "https://jj.wd5.myworkdayjobs.com/DisplacedEmployees/job/Raritan-New-Jersey-United-States-of-America/Lead-AI-Engineer--Semantic-Data_R-112314",
+      "job_url": "https://jobsglitch.com/jobs/6b11c915fb3d8cb5d3fd4899",
       "source": "workday"
     },
     {
@@ -3900,6 +5058,60 @@
       "source": "workday"
     },
     {
+      "id": "6b1491fee47e65238a89ef58",
+      "company": "The Options Clearing",
+      "title": "Associate Principal, Software Engineering: Java",
+      "locations": [
+        "Chicago - 125 S Franklin"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 165700,
+        "annual_max": 188100,
+        "currency": "USD",
+        "band": "150k-200k",
+        "min": 165700.0,
+        "max": 188100.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-03T00:00:00.000",
+      "last_checked_at": "2026-12-06T10:36:50.966",
+      "apply_url": "https://theocc.wd5.myworkdayjobs.com/careers/job/Chicago---125-S-Franklin/Associate-Principal--Software-Engineering--Java_REQ-4972",
+      "job_url": "https://jobsglitch.com/jobs/6b1491fee47e65238a89ef58",
+      "source": "workday"
+    },
+    {
+      "id": "6b11b111fb3d8cb5d3f46e51",
+      "company": "Globalhr",
+      "title": "Principal Platform Software Engineer",
+      "locations": [
+        "US-IA-CEDAR RAPIDS-131 ~ 5450 C Ave NE ~ BLDG 131"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 107500,
+        "annual_max": 204500,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 107500.0,
+        "max": 204500.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-03T00:00:00.000",
+      "last_checked_at": "2026-12-03T18:12:33.783",
+      "apply_url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/Principal-Platform-Software-Engineer_01884872",
+      "job_url": "https://jobsglitch.com/jobs/6b11b111fb3d8cb5d3f46e51",
+      "source": "workday"
+    },
+    {
       "id": "6b130f5758a48a421975e7b0",
       "company": "NGC",
       "title": "Sr Principal Engineer DevOps (CI Poly)",
@@ -3962,60 +5174,6 @@
       "source": "workday"
     },
     {
-      "id": "6b1491fee47e65238a89ef58",
-      "company": "The Options Clearing",
-      "title": "Associate Principal, Software Engineering: Java",
-      "locations": [
-        "Chicago - 125 S Franklin"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 165700,
-        "annual_max": 188100,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 165700.0,
-        "max": 188100.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-03T00:00:00.000",
-      "last_checked_at": "2026-12-06T10:36:50.966",
-      "apply_url": "https://theocc.wd5.myworkdayjobs.com/careers/job/Chicago---125-S-Franklin/Associate-Principal--Software-Engineering--Java_REQ-4972",
-      "job_url": "https://jobsglitch.com/jobs/6b1491fee47e65238a89ef58",
-      "source": "workday"
-    },
-    {
-      "id": "6b11b111fb3d8cb5d3f46e51",
-      "company": "Globalhr",
-      "title": "Principal Platform Software Engineer",
-      "locations": [
-        "US-IA-CEDAR RAPIDS-131 ~ 5450 C Ave NE ~ BLDG 131"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 107500,
-        "annual_max": 204500,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 107500.0,
-        "max": 204500.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-03T00:00:00.000",
-      "last_checked_at": "2026-12-03T18:12:33.783",
-      "apply_url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/Principal-Platform-Software-Engineer_01884872",
-      "job_url": "https://jobsglitch.com/jobs/6b11b111fb3d8cb5d3f46e51",
-      "source": "workday"
-    },
-    {
       "id": "6b152104e47e65238ab3b99a",
       "company": "Analog Devices",
       "title": "Senior Engineer, Machine Learning",
@@ -4040,34 +5198,6 @@
       "last_checked_at": "2026-12-06T08:47:00.522",
       "apply_url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Senior-Engineer--Machine-Learning_R269689",
       "job_url": "https://jobsglitch.com/jobs/6b152104e47e65238ab3b99a",
-      "source": "workday"
-    },
-    {
-      "id": "6b12134a0cd1cf477ed979d3",
-      "company": "Johnson & Johnson Services Inc. Legal Entity",
-      "title": "Sr AI Engineer",
-      "locations": [
-        "Titusville, New Jersey, United States of America",
-        "Horsham, Pennsylvania, United States of America"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": false,
-      "salary": {
-        "annual_min": 112000,
-        "annual_max": 180550,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 112000.0,
-        "max": 180550.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-03T00:00:00.000",
-      "last_checked_at": "2026-12-05T14:34:50.880",
-      "apply_url": "https://jj.wd5.myworkdayjobs.com/DisplacedEmployees/job/Titusville-New-Jersey-United-States-of-America/Sr-AI-Engineer_R-114625",
-      "job_url": "https://jobsglitch.com/jobs/6b12134a0cd1cf477ed979d3",
       "source": "workday"
     },
     {
@@ -4255,6 +5385,63 @@
       "source": "workday"
     },
     {
+      "id": "6b15f480e47e65238af1ad0e",
+      "company": "Actionstep",
+      "title": "AI Native Software Engineer, AI Labs",
+      "locations": [
+        "Denver, Colorado, United States",
+        "Dallas, Texas, United States",
+        "Austin, Texas, United States"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 65000,
+        "annual_max": 105000,
+        "currency": "USD",
+        "band": "50k-75k",
+        "min": 65000.0,
+        "max": 105000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-03T00:00:00.000",
+      "last_checked_at": "2026-12-08T16:45:21.101",
+      "apply_url": "https://apply.workable.com/j/4B68C41FFD",
+      "job_url": "https://jobsglitch.com/jobs/6b15f480e47e65238af1ad0e",
+      "source": "workable"
+    },
+    {
+      "id": "6b12134a0cd1cf477ed979d3",
+      "company": "Johnson & Johnson Services Inc. Legal Entity",
+      "title": "Sr AI Engineer",
+      "locations": [
+        "Titusville, New Jersey, United States of America",
+        "Horsham, Pennsylvania, United States of America"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": 112000,
+        "annual_max": 180550,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 112000.0,
+        "max": 180550.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-03T00:00:00.000",
+      "last_checked_at": "2026-12-05T14:34:50.880",
+      "apply_url": "https://jj.wd5.myworkdayjobs.com/DisplacedEmployees/job/Titusville-New-Jersey-United-States-of-America/Sr-AI-Engineer_R-114625",
+      "job_url": "https://jobsglitch.com/jobs/6b12134a0cd1cf477ed979d3",
+      "source": "workday"
+    },
+    {
       "id": "6b1349bcb55cab6e80114c4b",
       "company": "Travelers",
       "title": "Senior Software Engineer (AI, Node, AWS)",
@@ -4280,6 +5467,62 @@
       "last_checked_at": "2026-12-05T23:16:27.801",
       "apply_url": "https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Senior-Software-Engineer--AI--Node--AWS-_R-53858",
       "job_url": "https://jobsglitch.com/jobs/6b1349bcb55cab6e80114c4b",
+      "source": "workday"
+    },
+    {
+      "id": "6b12c4bb606a0fc880ff2bc2",
+      "company": "Globalhr",
+      "title": "Full Stack AI Software Engineer",
+      "locations": [
+        "US-MA-CAMBRIDGE-BBN06 ~ 10 & 50 Moulton St ~ MOULTON B6"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 95500,
+        "annual_max": 181700,
+        "currency": "USD",
+        "band": "75k-100k",
+        "min": 95500.0,
+        "max": 181700.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-03T00:00:00.000",
+      "last_checked_at": "2026-12-04T13:48:43.190",
+      "apply_url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Full-Stack-AI-Software-Engineer_01893028",
+      "job_url": "https://jobsglitch.com/jobs/6b12c4bb606a0fc880ff2bc2",
+      "source": "workday"
+    },
+    {
+      "id": "6b120c4e0cd1cf477ed72daf",
+      "company": "U.S. Bank",
+      "title": "Sr Software Engineer (Full-stack, Generative AI)",
+      "locations": [
+        "Hopkins, MN",
+        "Charlotte, NC",
+        "Englewood, CO"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 119765,
+        "annual_max": 140900,
+        "currency": "USD",
+        "band": "100k-150k",
+        "min": 119765.0,
+        "max": 140900.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-03T00:00:00.000",
+      "last_checked_at": "2026-12-04T12:43:53.370",
+      "apply_url": "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Hopkins-MN/Sr-Software-Engineer--Full-stack--Generative-AI-_2026-0033043",
+      "job_url": "https://jobsglitch.com/jobs/6b120c4e0cd1cf477ed72daf",
       "source": "workday"
     },
     {
@@ -4376,62 +5619,6 @@
       "source": "workday"
     },
     {
-      "id": "6b12c4bb606a0fc880ff2bc2",
-      "company": "Globalhr",
-      "title": "Full Stack AI Software Engineer",
-      "locations": [
-        "US-MA-CAMBRIDGE-BBN06 ~ 10 & 50 Moulton St ~ MOULTON B6"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 95500,
-        "annual_max": 181700,
-        "currency": "USD",
-        "band": "75k-100k",
-        "min": 95500.0,
-        "max": 181700.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-03T00:00:00.000",
-      "last_checked_at": "2026-12-04T13:48:43.190",
-      "apply_url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Full-Stack-AI-Software-Engineer_01893028",
-      "job_url": "https://jobsglitch.com/jobs/6b12c4bb606a0fc880ff2bc2",
-      "source": "workday"
-    },
-    {
-      "id": "6b120c4e0cd1cf477ed72daf",
-      "company": "U.S. Bank",
-      "title": "Sr Software Engineer (Full-stack, Generative AI)",
-      "locations": [
-        "Hopkins, MN",
-        "Charlotte, NC",
-        "Englewood, CO"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 119765,
-        "annual_max": 140900,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 119765.0,
-        "max": 140900.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-03T00:00:00.000",
-      "last_checked_at": "2026-12-04T12:43:53.370",
-      "apply_url": "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Hopkins-MN/Sr-Software-Engineer--Full-stack--Generative-AI-_2026-0033043",
-      "job_url": "https://jobsglitch.com/jobs/6b120c4e0cd1cf477ed72daf",
-      "source": "workday"
-    },
-    {
       "id": "6b119451fb3d8cb5d3eb6c17",
       "company": "Amazon Web Services, Inc.",
       "title": "Applied Scientist",
@@ -4454,7 +5641,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-03T00:00:00.000",
-      "last_checked_at": "2026-12-07T01:47:38.771",
+      "last_checked_at": "2026-12-08T11:24:31.797",
       "apply_url": "https://www.amazon.jobs/en/jobs/10620020/applied-scientist",
       "job_url": "https://jobsglitch.com/jobs/6b119451fb3d8cb5d3eb6c17",
       "source": "amazon"
@@ -4511,7 +5698,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T23:59:16.000",
-      "last_checked_at": "2026-12-07T10:49:40.010",
+      "last_checked_at": "2026-12-08T15:20:33.348",
       "apply_url": "https://liftoff.io/job/8431948?gh_jid=8431948",
       "job_url": "https://jobsglitch.com/jobs/6b10e9f310738c20901797a5",
       "source": "greenhouse"
@@ -4538,7 +5725,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T23:57:46.000",
-      "last_checked_at": "2026-12-07T13:34:50.215",
+      "last_checked_at": "2026-12-08T05:34:55.030",
       "apply_url": "https://www.netradyne.com/company/careers?gh_jid=4760191005",
       "job_url": "https://jobsglitch.com/jobs/6b10eb9910738c209017fa0d",
       "source": "greenhouse"
@@ -4565,7 +5752,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T23:47:31.587",
-      "last_checked_at": "2026-12-07T13:34:59.693",
+      "last_checked_at": "2026-12-08T05:35:15.091",
       "apply_url": "https://jobs.ashbyhq.com/Astro-Mechanica/fda3b623-ab32-4d55-9f1d-7978fd1ea4c8",
       "job_url": "https://jobsglitch.com/jobs/6b10d0be10738c20900f88db",
       "source": "ashby"
@@ -4592,7 +5779,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T23:33:44.000",
-      "last_checked_at": "2026-12-07T14:41:25.807",
+      "last_checked_at": "2026-12-08T15:57:05.249",
       "apply_url": "https://job-boards.greenhouse.io/archer56/jobs/8202960003",
       "job_url": "https://jobsglitch.com/jobs/6b10d07810738c20900f71d6",
       "source": "greenhouse"
@@ -4619,7 +5806,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T23:18:36.870",
-      "last_checked_at": "2026-12-07T08:02:16.539",
+      "last_checked_at": "2026-12-08T13:47:59.348",
       "apply_url": "https://jobs.ashbyhq.com/radiant-industries/f23addd9-acef-405a-bd17-5ac83211e685",
       "job_url": "https://jobsglitch.com/jobs/6b10b74510738c209007412f",
       "source": "ashby"
@@ -4646,36 +5833,9 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T23:18:05.000",
-      "last_checked_at": "2026-12-07T13:08:21.390",
+      "last_checked_at": "2026-12-08T13:12:27.635",
       "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5315118007",
       "job_url": "https://jobsglitch.com/jobs/6b10bd0610738c209008ee50",
-      "source": "greenhouse"
-    },
-    {
-      "id": "6b10bd0510738c209008ed97",
-      "company": "Zscaler",
-      "title": "Principal Software Development Engineer",
-      "locations": [
-        "USA - Update Location"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 180000,
-        "annual_max": 265000,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 180000.0,
-        "max": 265000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T23:18:05.000",
-      "last_checked_at": "2026-12-07T13:08:21.390",
-      "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5298023007",
-      "job_url": "https://jobsglitch.com/jobs/6b10bd0510738c209008ed97",
       "source": "greenhouse"
     },
     {
@@ -4700,7 +5860,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T23:11:02.000",
-      "last_checked_at": "2026-12-07T14:41:25.807",
+      "last_checked_at": "2026-12-08T15:57:05.249",
       "apply_url": "https://job-boards.greenhouse.io/archer56/jobs/7798881003",
       "job_url": "https://jobsglitch.com/jobs/6b10d07910738c20900f71e4",
       "source": "greenhouse"
@@ -4727,7 +5887,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T23:10:39.000",
-      "last_checked_at": "2026-12-07T11:06:10.506",
+      "last_checked_at": "2026-12-08T03:06:28.245",
       "apply_url": "https://job-boards.greenhouse.io/latitude/jobs/8439533",
       "job_url": "https://jobsglitch.com/jobs/6b10cb1e10738c20900dc7c4",
       "source": "greenhouse"
@@ -4754,7 +5914,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T23:02:30.912",
-      "last_checked_at": "2026-12-07T11:32:23.894",
+      "last_checked_at": "2026-12-08T00:32:54.507",
       "apply_url": "https://jobs.lever.co/CesiumAstro/dfe07d4a-7945-4aaf-831b-dbcd94a56bed",
       "job_url": "https://jobsglitch.com/jobs/6b10e79410738c209016fda8",
       "source": "lever"
@@ -4781,7 +5941,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T22:49:16.134",
-      "last_checked_at": "2026-12-07T04:33:18.585",
+      "last_checked_at": "2026-12-08T12:33:57.050",
       "apply_url": "https://jobs.ashbyhq.com/cerebras/aa63c764-2bca-479f-92eb-e2e2c942e383",
       "job_url": "https://jobsglitch.com/jobs/6b10ebe910738c2090181f92",
       "source": "ashby"
@@ -4808,7 +5968,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T22:29:54.580",
-      "last_checked_at": "2026-12-07T09:40:36.081",
+      "last_checked_at": "2026-12-08T14:40:50.846",
       "apply_url": "https://jobs.ashbyhq.com/simspace-corporation/89f41bd4-4fd6-4757-ace4-79b21e2d19dd",
       "job_url": "https://jobsglitch.com/jobs/6b10aa5410738c209003c1c4",
       "source": "ashby"
@@ -4835,7 +5995,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T22:27:06.830",
-      "last_checked_at": "2026-12-07T04:24:16.605",
+      "last_checked_at": "2026-12-08T10:09:50.618",
       "apply_url": "https://jobs.ashbyhq.com/temporal/ccdfac80-07eb-4796-8442-dd9639e3d415",
       "job_url": "https://jobsglitch.com/jobs/6b10a84310738c2090033aa4",
       "source": "ashby"
@@ -4862,7 +6022,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T21:57:07.283",
-      "last_checked_at": "2026-12-07T08:13:19.386",
+      "last_checked_at": "2026-12-08T12:13:45.061",
       "apply_url": "https://jobs.ashbyhq.com/akasa/125dd2de-dd31-4363-a0e3-770da2314fb6",
       "job_url": "https://jobsglitch.com/jobs/6b10cb9f10738c20900ddf58",
       "source": "ashby"
@@ -4889,37 +6049,10 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T21:48:19.726",
-      "last_checked_at": "2026-12-07T15:34:40.031",
+      "last_checked_at": "2026-12-08T07:35:01.053",
       "apply_url": "https://jobs.ashbyhq.com/Grindr%20LLC/4e9c7ef5-bcbe-475a-9be6-f14b4d9ed059",
       "job_url": "https://jobsglitch.com/jobs/6b10ff7a95371b7a8323676c",
       "source": "ashby"
-    },
-    {
-      "id": "6b108bcebbdea8a71e7e4ae8",
-      "company": "Anthropic",
-      "title": "Staff+ Software Engineer, Fleet Observability & Telemetry",
-      "locations": [
-        "San Francisco, CA | New York City, NY | Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 320000,
-        "annual_max": 485000,
-        "currency": "USD",
-        "band": "200k+",
-        "min": 320000.0,
-        "max": 485000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T21:18:34.000",
-      "last_checked_at": "2026-12-07T16:00:27.834",
-      "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5499340008",
-      "job_url": "https://jobsglitch.com/jobs/6b108bcebbdea8a71e7e4ae8",
-      "source": "greenhouse"
     },
     {
       "id": "6b10bca010738c209008baae",
@@ -4943,7 +6076,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T21:09:03.000",
-      "last_checked_at": "2026-12-07T10:32:37.982",
+      "last_checked_at": "2026-12-08T11:48:05.569",
       "apply_url": "https://www.bill.com/job?6268076004&gh_jid=6268076004",
       "job_url": "https://jobsglitch.com/jobs/6b10bca010738c209008baae",
       "source": "greenhouse"
@@ -4970,36 +6103,9 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T21:07:22.000",
-      "last_checked_at": "2026-12-07T10:32:37.982",
+      "last_checked_at": "2026-12-08T11:48:05.569",
       "apply_url": "https://www.bill.com/job?6268144004&gh_jid=6268144004",
       "job_url": "https://jobsglitch.com/jobs/6b10bca010738c209008bab7",
-      "source": "greenhouse"
-    },
-    {
-      "id": "6b108bcebbdea8a71e7e4adc",
-      "company": "Anthropic",
-      "title": "Staff+ Software Engineer, Cloud Billing & Cost Attribution",
-      "locations": [
-        "San Francisco, CA | New York City, NY | Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 320000,
-        "annual_max": 485000,
-        "currency": "USD",
-        "band": "200k+",
-        "min": 320000.0,
-        "max": 485000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T20:58:33.000",
-      "last_checked_at": "2026-12-07T16:00:27.834",
-      "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5499346008",
-      "job_url": "https://jobsglitch.com/jobs/6b108bcebbdea8a71e7e4adc",
       "source": "greenhouse"
     },
     {
@@ -5024,7 +6130,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T20:52:37.000",
-      "last_checked_at": "2026-12-07T12:32:47.378",
+      "last_checked_at": "2026-12-08T13:03:33.762",
       "apply_url": "https://lifeattiktok.com/search/7714812488249559301",
       "job_url": "https://jobsglitch.com/jobs/6b11652863b36febd1b0b649",
       "source": "tiktok"
@@ -5051,36 +6157,9 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T20:50:01.000",
-      "last_checked_at": "2026-12-07T14:27:55.141",
+      "last_checked_at": "2026-12-08T03:28:09.035",
       "apply_url": "https://job-boards.greenhouse.io/chainguard/jobs/4733191006",
       "job_url": "https://jobsglitch.com/jobs/6b10d5ab10738c209011216c",
-      "source": "greenhouse"
-    },
-    {
-      "id": "6b108bcdbbdea8a71e7e4a9e",
-      "company": "Anthropic",
-      "title": "Staff+ Site Reliability Engineer, Fleet & Capacity",
-      "locations": [
-        "San Francisco, CA | New York City, NY | Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 320000,
-        "annual_max": 485000,
-        "currency": "USD",
-        "band": "200k+",
-        "min": 320000.0,
-        "max": 485000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T20:43:31.000",
-      "last_checked_at": "2026-12-07T16:00:27.834",
-      "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5499333008",
-      "job_url": "https://jobsglitch.com/jobs/6b108bcdbbdea8a71e7e4a9e",
       "source": "greenhouse"
     },
     {
@@ -5103,7 +6182,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T20:28:25.000",
-      "last_checked_at": "2026-12-07T09:54:36.709",
+      "last_checked_at": "2026-12-08T11:09:55.198",
       "apply_url": "https://job-boards.greenhouse.io/figure/jobs/8961599002",
       "job_url": "https://jobsglitch.com/jobs/6b10eeae10738c209018f8b5",
       "source": "greenhouse"
@@ -5131,7 +6210,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T20:28:16.000",
-      "last_checked_at": "2026-12-07T10:44:58.422",
+      "last_checked_at": "2026-12-08T12:07:55.597",
       "apply_url": "https://careers.hubspot.com/en/jobs/8439050?gh_jid=8439050",
       "job_url": "https://jobsglitch.com/jobs/6b10870dbbdea8a71e7cbf33",
       "source": "greenhouse"
@@ -5158,7 +6237,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T20:04:44.859",
-      "last_checked_at": "2026-12-07T03:10:33.851",
+      "last_checked_at": "2026-12-08T08:11:08.640",
       "apply_url": "https://jobs.ashbyhq.com/oneapp/0ceb0ec0-d488-4bb4-82d7-4f79736380ee",
       "job_url": "https://jobsglitch.com/jobs/6b10bf5b10738c209009a2d1",
       "source": "ashby"
@@ -5185,7 +6264,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T20:01:40.000",
-      "last_checked_at": "2026-12-07T06:26:20.116",
+      "last_checked_at": "2026-12-08T09:29:28.326",
       "apply_url": "https://job-boards.greenhouse.io/hearst/jobs/4528910009",
       "job_url": "https://jobsglitch.com/jobs/6b108807bbdea8a71e7d07a8",
       "source": "greenhouse"
@@ -5212,7 +6291,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T19:59:41.000",
-      "last_checked_at": "2026-12-07T07:34:59.404",
+      "last_checked_at": "2026-12-08T12:35:46.721",
       "apply_url": "https://job-boards.greenhouse.io/onetrust/jobs/8405040",
       "job_url": "https://jobsglitch.com/jobs/6b107dd0bbdea8a71e7921b0",
       "source": "greenhouse"
@@ -5239,9 +6318,36 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T19:54:27.000",
-      "last_checked_at": "2026-12-07T09:10:00.366",
+      "last_checked_at": "2026-12-08T09:22:05.269",
       "apply_url": "https://boards.greenhouse.io/coupanginternal/jobs/8356963?gh_jid=8356963",
       "job_url": "https://jobsglitch.com/jobs/6b1084afbbdea8a71e7bd001",
+      "source": "greenhouse"
+    },
+    {
+      "id": "6b108bcebbdea8a71e7e4af1",
+      "company": "Anthropic",
+      "title": "Staff+ Software Engineer, Internal Tooling Platform",
+      "locations": [
+        "San Francisco, CA | New York City, NY | Seattle, WA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote_friendly": null,
+      "salary": {
+        "annual_min": 405000,
+        "annual_max": 625000,
+        "currency": "USD",
+        "band": "200k+",
+        "min": 405000.0,
+        "max": 625000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-02T19:44:19.000",
+      "last_checked_at": "2026-12-08T04:23:30.422",
+      "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5499334008",
+      "job_url": "https://jobsglitch.com/jobs/6b108bcebbdea8a71e7e4af1",
       "source": "greenhouse"
     },
     {
@@ -5266,7 +6372,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T19:39:00.000",
-      "last_checked_at": "2026-12-07T16:29:11.429",
+      "last_checked_at": "2026-12-08T06:07:38.473",
       "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8433778",
       "job_url": "https://jobsglitch.com/jobs/6b108860bbdea8a71e7d35cb",
       "source": "greenhouse"
@@ -5293,7 +6399,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T19:25:32.000",
-      "last_checked_at": "2026-12-07T10:44:58.422",
+      "last_checked_at": "2026-12-08T12:07:55.597",
       "apply_url": "https://careers.hubspot.com/en/jobs/8438385?gh_jid=8438385",
       "job_url": "https://jobsglitch.com/jobs/6b10870dbbdea8a71e7cbf34",
       "source": "greenhouse"
@@ -5320,7 +6426,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T19:22:45.000",
-      "last_checked_at": "2026-12-07T10:13:21.862",
+      "last_checked_at": "2026-12-08T11:56:26.878",
       "apply_url": "https://careers.roblox.com/jobs/8412822?gh_jid=8412822",
       "job_url": "https://jobsglitch.com/jobs/6b107fdabbdea8a71e79cc11",
       "source": "greenhouse"
@@ -5347,36 +6453,9 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T19:07:40.000",
-      "last_checked_at": "2026-12-07T06:44:45.229",
+      "last_checked_at": "2026-12-08T12:19:05.893",
       "apply_url": "https://job-boards.greenhouse.io/zocdoc/jobs/8397026",
       "job_url": "https://jobsglitch.com/jobs/6b108ed3bbdea8a71e7efd65",
-      "source": "greenhouse"
-    },
-    {
-      "id": "6b106cdc1445b104df0131ac",
-      "company": "Airbnb",
-      "title": "Staff Machine Learning Engineer, AI Platform",
-      "locations": [
-        "United States"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 196000,
-        "annual_max": 227000,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 196000.0,
-        "max": 227000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T18:12:41.000",
-      "last_checked_at": "2026-12-07T12:30:35.775",
-      "apply_url": "https://careers.airbnb.com/positions/8412761?gh_jid=8412761",
-      "job_url": "https://jobsglitch.com/jobs/6b106cdc1445b104df0131ac",
       "source": "greenhouse"
     },
     {
@@ -5401,7 +6480,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T18:00:31.000",
-      "last_checked_at": "2026-12-07T14:40:38.546",
+      "last_checked_at": "2026-12-08T16:22:13.299",
       "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8438487&gh_jid=8438487",
       "job_url": "https://jobsglitch.com/jobs/6b107e8fbbdea8a71e796f4a",
       "source": "greenhouse"
@@ -5428,7 +6507,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T18:00:24.000",
-      "last_checked_at": "2026-12-07T14:40:38.546",
+      "last_checked_at": "2026-12-08T16:22:13.299",
       "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8438485&gh_jid=8438485",
       "job_url": "https://jobsglitch.com/jobs/6b107e8fbbdea8a71e796f4d",
       "source": "greenhouse"
@@ -5455,7 +6534,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T18:00:21.000",
-      "last_checked_at": "2026-12-07T14:40:38.546",
+      "last_checked_at": "2026-12-08T16:22:13.299",
       "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8438482&gh_jid=8438482",
       "job_url": "https://jobsglitch.com/jobs/6b107e8fbbdea8a71e796f4b",
       "source": "greenhouse"
@@ -5482,7 +6561,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T17:12:44.000",
-      "last_checked_at": "2026-12-07T08:02:54.552",
+      "last_checked_at": "2026-12-08T09:18:40.432",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436311",
       "job_url": "https://jobsglitch.com/jobs/6b107c9cbbdea8a71e78be54",
       "source": "greenhouse"
@@ -5509,7 +6588,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T17:10:00.160",
-      "last_checked_at": "2026-12-07T16:36:44.724",
+      "last_checked_at": "2026-12-08T08:36:57.034",
       "apply_url": "https://jobs.ashbyhq.com/generalintuition-medal/61b0c4bb-37f2-4403-a94c-ac5ecb3c2445",
       "job_url": "https://jobsglitch.com/jobs/6b10588e1445b104dffacc7a",
       "source": "ashby"
@@ -5536,7 +6615,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T16:40:46.000",
-      "last_checked_at": "2026-12-07T08:18:10.782",
+      "last_checked_at": "2026-12-08T09:27:58.312",
       "apply_url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74558",
       "job_url": "https://jobsglitch.com/jobs/6b106ffabbdea8a71e751885",
       "source": "oracle_hcm"
@@ -5563,36 +6642,9 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T16:18:26.000",
-      "last_checked_at": "2026-12-07T01:58:50.585",
+      "last_checked_at": "2026-12-08T09:59:10.017",
       "apply_url": "https://job-boards.greenhouse.io/monstro/jobs/4529522009",
       "job_url": "https://jobsglitch.com/jobs/6b10b06f10738c2090057533",
-      "source": "greenhouse"
-    },
-    {
-      "id": "6b1046f11445b104dff5281e",
-      "company": "Anduril Industries",
-      "title": "Staff Software Engineer (Arsenal 2)",
-      "locations": [
-        "Santa Ana, California, United States"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 220000,
-        "annual_max": 292000,
-        "currency": "USD",
-        "band": "200k+",
-        "min": 220000.0,
-        "max": 292000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T16:12:27.000",
-      "last_checked_at": "2026-12-07T15:35:36.975",
-      "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5314308007?gh_jid=5314308007",
-      "job_url": "https://jobsglitch.com/jobs/6b1046f11445b104dff5281e",
       "source": "greenhouse"
     },
     {
@@ -5617,7 +6669,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T16:08:33.000",
-      "last_checked_at": "2026-12-07T12:26:21.498",
+      "last_checked_at": "2026-12-08T04:26:39.907",
       "apply_url": "https://job-boards.greenhouse.io/heraldapi/jobs/5497505008",
       "job_url": "https://jobsglitch.com/jobs/6b10462f1445b104dff4cfe8",
       "source": "greenhouse"
@@ -5644,7 +6696,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T15:52:11.000",
-      "last_checked_at": "2026-12-07T15:18:30.516",
+      "last_checked_at": "2026-12-08T04:18:50.033",
       "apply_url": "https://job-boards.greenhouse.io/clarityinnovates/jobs/5311841007",
       "job_url": "https://jobsglitch.com/jobs/6b104d5e1445b104dff73169",
       "source": "greenhouse"
@@ -5671,10 +6723,37 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T15:48:56.000",
-      "last_checked_at": "2026-12-07T10:41:09.490",
+      "last_checked_at": "2026-12-08T16:19:47.062",
       "apply_url": "https://www.klaviyo.com/careers/jobs/8222267003?gh_jid=8222267003",
       "job_url": "https://jobsglitch.com/jobs/6b108c48bbdea8a71e7e6241",
       "source": "greenhouse"
+    },
+    {
+      "id": "6b176155e47e65238a608c19",
+      "company": "Lansweeper",
+      "title": "Integrations & AI Engineer",
+      "locations": [
+        "Ghent, Brussels, Belgium"
+      ],
+      "countries": [
+        "Belgium"
+      ],
+      "remote_friendly": false,
+      "salary": {
+        "annual_min": null,
+        "annual_max": null,
+        "currency": "EUR",
+        "band": "50k-75k",
+        "min": 56000.0,
+        "max": 84000.0,
+        "period": "yearly",
+        "is_estimated": false
+      },
+      "posted_at": "2026-12-02T12:38:06.000",
+      "last_checked_at": "2026-12-08T16:28:15.912",
+      "apply_url": "https://careers.lansweeper.com/o/integrations-ai-engineer",
+      "job_url": "https://jobsglitch.com/jobs/6b176155e47e65238a608c19",
+      "source": "recruitee"
     },
     {
       "id": "6b101de41445b104dfe62c32",
@@ -5701,7 +6780,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T09:16:22.893",
-      "last_checked_at": "2026-12-07T03:03:03.168",
+      "last_checked_at": "2026-12-08T11:03:23.396",
       "apply_url": "https://jobs.ashbyhq.com/joko/40c27ae8-4225-4656-99e9-c86fe05feb62",
       "job_url": "https://jobsglitch.com/jobs/6b101de41445b104dfe62c32",
       "source": "ashby"
@@ -5728,7 +6807,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T06:49:40.151",
-      "last_checked_at": "2026-12-07T02:58:32.334",
+      "last_checked_at": "2026-12-08T07:29:00.089",
       "apply_url": "https://jobs.ashbyhq.com/XDOF/b3a70bea-80f6-4cb8-8cb5-23566a4a7d34",
       "job_url": "https://jobsglitch.com/jobs/6b102ab31445b104dfeb8638",
       "source": "ashby"
@@ -5756,7 +6835,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T05:00:00.000",
-      "last_checked_at": "2026-12-06T23:01:59.606",
+      "last_checked_at": "2026-12-07T23:02:08.613",
       "apply_url": "https://careers-allspringglobal.icims.com/jobs/1281/application-engineer---ai/job",
       "job_url": "https://jobsglitch.com/jobs/6b1098893446d036073288ed",
       "source": "icims"
@@ -5783,7 +6862,7 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T03:54:14.000",
-      "last_checked_at": "2026-12-07T02:42:42.310",
+      "last_checked_at": "2026-12-08T10:43:02.334",
       "apply_url": "https://job-boards.greenhouse.io/leagueinc/jobs/6277101004",
       "job_url": "https://jobsglitch.com/jobs/6b0fbf31cd9baf68ca31946c",
       "source": "greenhouse"
@@ -5810,1265 +6889,9 @@
         "is_estimated": false
       },
       "posted_at": "2026-12-02T03:20:11.000",
-      "last_checked_at": "2026-12-07T16:46:24.599",
+      "last_checked_at": "2026-12-08T05:46:49.610",
       "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5313911007",
       "job_url": "https://jobsglitch.com/jobs/6b0f970ccd9baf68ca25ad65",
-      "source": "greenhouse"
-    },
-    {
-      "id": "6b0f970bcd9baf68ca25ad62",
-      "company": "Verkada",
-      "title": "Staff Backend Engineer - Licensing & Revenue Platform",
-      "locations": [
-        "San Mateo, CA United States"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 150000,
-        "annual_max": 300000,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 150000.0,
-        "max": 300000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T03:18:45.000",
-      "last_checked_at": "2026-12-07T16:46:24.599",
-      "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5313910007",
-      "job_url": "https://jobsglitch.com/jobs/6b0f970bcd9baf68ca25ad62",
-      "source": "greenhouse"
-    },
-    {
-      "id": "6b102e181445b104dfec9996",
-      "company": "Auger",
-      "title": "Applied Scientist - Applied Scientist - Small Language Models and Post-Training",
-      "locations": [
-        "Bellevue",
-        "Bellevue, United States"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": false,
-      "salary": {
-        "annual_min": 180000,
-        "annual_max": 250000,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 180000.0,
-        "max": 250000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T01:05:31.768",
-      "last_checked_at": "2026-12-07T07:38:12.041",
-      "apply_url": "https://jobs.gem.com/auger/am9icG9zdDqiLhq4nFZ1LysUh-lCwV4w",
-      "job_url": "https://jobsglitch.com/jobs/6b102e181445b104dfec9996",
-      "source": "gem"
-    },
-    {
-      "id": "6b0f7afccd9baf68ca1b9349",
-      "company": "Slash Financial",
-      "title": "Staff Software Engineer (IOS React Native)",
-      "locations": [
-        "San Francisco Office"
-      ],
-      "countries": [
-        "Mexico"
-      ],
-      "remote_friendly": false,
-      "salary": {
-        "annual_min": 250000,
-        "annual_max": 500000,
-        "currency": "USD",
-        "band": "200k+",
-        "min": 250000.0,
-        "max": 500000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:38:38.508",
-      "last_checked_at": "2026-12-07T14:16:27.248",
-      "apply_url": "https://jobs.ashbyhq.com/slash-financial/13d5039b-dda6-45aa-9e3f-915ab204492d",
-      "job_url": "https://jobsglitch.com/jobs/6b0f7afccd9baf68ca1b9349",
-      "source": "ashby"
-    },
-    {
-      "id": "6b0f7264cd9baf68ca1879aa",
-      "company": "NT Concepts",
-      "title": "Senior AI/ML Engineer",
-      "locations": [
-        "Chantilly, VA; Vienna, VA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 131376,
-        "annual_max": 243984,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 131376.0,
-        "max": 243984.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:08:49.000",
-      "last_checked_at": "2026-12-07T07:52:39.182",
-      "apply_url": "https://job-boards.greenhouse.io/ntconcepts/jobs/6276860004",
-      "job_url": "https://jobsglitch.com/jobs/6b0f7264cd9baf68ca1879aa",
-      "source": "greenhouse"
-    },
-    {
-      "id": "6b11623763b36febd1afca66",
-      "company": "Analog Devices",
-      "title": "Staff Engineer, Embedded Software",
-      "locations": [
-        "US, CA, San Jose, Rio Robles"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 255653,
-        "annual_max": 288558,
-        "currency": "USD",
-        "band": "200k+",
-        "min": 255653.0,
-        "max": 288558.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-06T08:47:00.522",
-      "apply_url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Staff-Engineer--Embedded-Software_R269806",
-      "job_url": "https://jobsglitch.com/jobs/6b11623763b36febd1afca66",
-      "source": "workday"
-    },
-    {
-      "id": "6b1285fd8a6687c231b552bb",
-      "company": "Procore",
-      "title": "Staff Software Engineer",
-      "locations": [
-        "US - Texas - Austin"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 168560,
-        "annual_max": 231770,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 168560.0,
-        "max": 231770.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-06T07:51:47.822",
-      "apply_url": "https://procore.wd12.myworkdayjobs.com/Procore_External_Careers/job/US---Texas---Austin/Staff-Software-Engineer_R0019135",
-      "job_url": "https://jobsglitch.com/jobs/6b1285fd8a6687c231b552bb",
-      "source": "workday"
-    },
-    {
-      "id": "6b11752063b36febd1b6fc1a",
-      "company": "Uplight",
-      "title": "Staff Software Engineer",
-      "locations": [
-        "United States"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 192920,
-        "annual_max": 192920,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 192920.0,
-        "max": 192920.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-06T19:57:19.250",
-      "apply_url": "https://jobs.jobvite.com/uplight/job/ogwaBfwh/apply",
-      "job_url": "https://jobsglitch.com/jobs/6b11752063b36febd1b6fc1a",
-      "source": "jobvite"
-    },
-    {
-      "id": "6b1188ed63b36febd1be33cf",
-      "company": "Teladoc",
-      "title": "Staff Data Engineer",
-      "locations": [
-        "USA - NY, New York City"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 193461,
-        "annual_max": 243600,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 193461.0,
-        "max": 243600.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-06T01:15:19.415",
-      "apply_url": "https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/USA---NY-New-York-City/Staff-Data-Engineer_JR21427",
-      "job_url": "https://jobsglitch.com/jobs/6b1188ed63b36febd1be33cf",
-      "source": "workday"
-    },
-    {
-      "id": "6b11a0d6fb3d8cb5d3ef7185",
-      "company": "Early Warning",
-      "title": "Sr Staff Platform Engineer",
-      "locations": [
-        "Scottsdale",
-        "Chicago"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 150000,
-        "annual_max": 205000,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 150000.0,
-        "max": 205000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-05T15:35:11.378",
-      "apply_url": "https://earlywarning.wd5.myworkdayjobs.com/earlywarningcareers/job/Scottsdale/Sr-Staff-Platform-Engineer_REQ20261103",
-      "job_url": "https://jobsglitch.com/jobs/6b11a0d6fb3d8cb5d3ef7185",
-      "source": "workday"
-    },
-    {
-      "id": "6b11a0d6fb3d8cb5d3ef7187",
-      "company": "Early Warning",
-      "title": "Staff Platform Engineer",
-      "locations": [
-        "Scottsdale",
-        "Chicago"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 124000,
-        "annual_max": 180000,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 124000.0,
-        "max": 180000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-03T17:03:18.343",
-      "apply_url": "https://earlywarning.wd5.myworkdayjobs.com/earlywarningcareers/job/Scottsdale/Staff-Platform-Engineer_REQ20261104",
-      "job_url": "https://jobsglitch.com/jobs/6b11a0d6fb3d8cb5d3ef7187",
-      "source": "workday"
-    },
-    {
-      "id": "6b1178ee63b36febd1b85fdd",
-      "company": "Stryker",
-      "title": "Staff Software Engineer, Applications",
-      "locations": [
-        "Florida, Weston 3365 Enterprise Avenue"
-      ],
-      "countries": [
-        "Cuba"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 102600,
-        "annual_max": 171000,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 102600.0,
-        "max": 171000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-03T14:13:03.946",
-      "apply_url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Florida-Weston-3365-Enterprise-Avenue/Staff-Software-Engineer--Applications_R577314",
-      "job_url": "https://jobsglitch.com/jobs/6b1178ee63b36febd1b85fdd",
-      "source": "workday"
-    },
-    {
-      "id": "6b128ef6606a0fc880ee18ce",
-      "company": "Ally",
-      "title": "Principal Software Engineer",
-      "locations": [
-        "Charlotte, NC"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": false,
-      "salary": {
-        "annual_min": 110000,
-        "annual_max": 180000,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 110000.0,
-        "max": 180000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-06T10:00:52.326",
-      "apply_url": "https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Principal-Software-Engineer_R2601488",
-      "job_url": "https://jobsglitch.com/jobs/6b128ef6606a0fc880ee18ce",
-      "source": "workday"
-    },
-    {
-      "id": "6b1299e3606a0fc880f123d6",
-      "company": "PTC",
-      "title": "Principal Software Engineer",
-      "locations": [
-        "Remote, USA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": true,
-      "salary": {
-        "annual_min": 130000,
-        "annual_max": 190000,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 130000.0,
-        "max": 190000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-05T22:27:04.164",
-      "apply_url": "https://ptc.wd1.myworkdayjobs.com/PTC/job/Remote-USA/Principal-Software-Engineer_JR113130",
-      "job_url": "https://jobsglitch.com/jobs/6b1299e3606a0fc880f123d6",
-      "source": "workday"
-    },
-    {
-      "id": "6b10947b3446d0360731428e",
-      "company": "Motorola Solutions",
-      "title": "Principal Android Software Engineer",
-      "locations": [
-        "Plantation, FL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 98100,
-        "annual_max": 196200,
-        "currency": "USD",
-        "band": "75k-100k",
-        "min": 98100.0,
-        "max": 196200.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-07T08:37:12.571",
-      "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Principal-Android-Software-Engineer_R68018",
-      "job_url": "https://jobsglitch.com/jobs/6b10947b3446d0360731428e",
-      "source": "workday"
-    },
-    {
-      "id": "6b1078cabbdea8a71e77831f",
-      "company": "NGC",
-      "title": "Principal Engineer Software",
-      "locations": [
-        "United States-Florida-Orlando"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 98400,
-        "annual_max": 147600,
-        "currency": "USD",
-        "band": "75k-100k",
-        "min": 98400.0,
-        "max": 147600.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-02T20:00:10.614",
-      "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Orlando/Principal-Engineer-Software_R10258738",
-      "job_url": "https://jobsglitch.com/jobs/6b1078cabbdea8a71e77831f",
-      "source": "workday"
-    },
-    {
-      "id": "6b11eee20cd1cf477ecefa51",
-      "company": "The Options Clearing",
-      "title": "Associate Principal, Software Engineering: Streaming Development",
-      "locations": [
-        "Dallas, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 124000,
-        "annual_max": 186900,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 124000.0,
-        "max": 186900.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-06T10:36:50.966",
-      "apply_url": "https://theocc.wd5.myworkdayjobs.com/careers/job/Dallas-TX/Associate-Principal--Software-Engineering--Streaming-Development_REQ-4964-1",
-      "job_url": "https://jobsglitch.com/jobs/6b11eee20cd1cf477ecefa51",
-      "source": "workday"
-    },
-    {
-      "id": "6b1122ae95371b7a832e3eb2",
-      "company": "SH CDNS Electronic Tech",
-      "title": "Sr. Principal Software Engineer",
-      "locations": [
-        "Burlington, MA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 143500,
-        "annual_max": 266500,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 143500.0,
-        "max": 266500.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-04T08:07:25.206",
-      "apply_url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Burlington-MA/Sr-Principal-Software-Engineer_R57395",
-      "job_url": "https://jobsglitch.com/jobs/6b1122ae95371b7a832e3eb2",
-      "source": "workday"
-    },
-    {
-      "id": "6b1095ba3446d03607318e4c",
-      "company": "IntelliPro Group Inc.",
-      "title": "Member of Technical Staff, Cloud & Infrastructure Security",
-      "locations": [
-        "San Mateo, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 200000,
-        "annual_max": 300000,
-        "currency": "USD",
-        "band": "200k+",
-        "min": 200000.0,
-        "max": 300000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-07T13:14:51.276",
-      "apply_url": "https://intellipro.applytojob.com/apply/4ncnTcNL8F/Member-Of-Technical-Staff-Cloud-Infrastructure-Security",
-      "job_url": "https://jobsglitch.com/jobs/6b1095ba3446d03607318e4c",
-      "source": "jazzhr"
-    },
-    {
-      "id": "6b133aeeb55cab6e800d36c1",
-      "company": "Revvity",
-      "title": "Senior Machine Learning Engineer – Federated & Distributed Learning (Remote - US)",
-      "locations": [
-        "US Remote - MA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": true,
-      "salary": {
-        "annual_min": 130000,
-        "annual_max": 220000,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 130000.0,
-        "max": 220000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-05T22:13:25.615",
-      "apply_url": "https://revvity.wd103.myworkdayjobs.com/External/job/US-Remote---MA/Senior-Machine-Learning-Engineer---Federated---Distributed-Learning--Remote---US-_JR-042931-1",
-      "job_url": "https://jobsglitch.com/jobs/6b133aeeb55cab6e800d36c1",
-      "source": "workday"
-    },
-    {
-      "id": "6b11875663b36febd1bd9bb9",
-      "company": "Groundswell",
-      "title": "Applied AI Engineer",
-      "locations": [
-        "Remote - Virginia",
-        "Remote - Washington D.C.",
-        "Remote - Wyoming",
-        "Remote - Wisconsin",
-        "Remote - West Virginia",
-        "Remote - Washington",
-        "Remote - Vermont",
-        "Remote - Utah",
-        "Remote - Texas",
-        "Remote - Tennessee",
-        "Remote - South Dakota",
-        "Remote - South Carolina",
-        "Remote - Rhode Island",
-        "Remote - Pennsylvania",
-        "Remote - Oregon",
-        "Remote - Oklahoma",
-        "Remote - Ohio",
-        "Remote - North Dakota",
-        "Remote - North Carolina",
-        "Remote - New York",
-        "Remote - New Mexico",
-        "Remote - New Jersey",
-        "Remote - New Hampshire",
-        "Remote - Nevada",
-        "Remote - Nebraska",
-        "Remote - Montana",
-        "Remote - Missouri",
-        "Remote - Mississippi",
-        "Remote - Minnesota",
-        "Remote - Michigan",
-        "Remote - Massachusetts",
-        "Remote - Maryland",
-        "Remote - Maine",
-        "Remote - Louisiana",
-        "Remote - Kentucky",
-        "Remote - Kansas",
-        "Remote - Iowa",
-        "Remote - Indiana",
-        "Remote - Illinois",
-        "Remote - Idaho",
-        "Remote - Hawaii",
-        "Remote - Georgia",
-        "Remote - Florida",
-        "Remote - Delaware",
-        "Remote - Connecticut",
-        "Remote - Colorado",
-        "Remote - California",
-        "Remote - Arkansas",
-        "Remote - Arizona",
-        "Remote - Alaska",
-        "Remote - Alabama"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": true,
-      "salary": {
-        "annual_min": 88177,
-        "annual_max": 171637,
-        "currency": "USD",
-        "band": "75k-100k",
-        "min": 88177.0,
-        "max": 171637.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-05T15:45:27.519",
-      "apply_url": "https://groundswell.wd12.myworkdayjobs.com/groundswell/job/Remote---Virginia/Applied-AI-Engineer_JR101095",
-      "job_url": "https://jobsglitch.com/jobs/6b11875663b36febd1bd9bb9",
-      "source": "workday"
-    },
-    {
-      "id": "6b10847bbbdea8a71e7bba9d",
-      "company": "KOBRE",
-      "title": "AI Engineer",
-      "locations": [
-        "New York City, NY, United States of America",
-        "Central, Hong Kong",
-        "Washington D.C., United States of America",
-        "San Francisco, CA, United States of America",
-        "Limassol, Cyprus",
-        "Dubai",
-        "Tel Aviv, Israel",
-        "Shanghai, China",
-        "Road Town, British Virgin Islands",
-        "Wilmington, DE, United States of America",
-        "Miami, FL, United States of America",
-        "London, United Kingdom",
-        "Seoul, South Korea",
-        "São Paulo, Brazil"
-      ],
-      "countries": [
-        "United States",
-        "Hong Kong",
-        "Cyprus",
-        "United Arab Emirates",
-        "Israel",
-        "China",
-        "British Virgin Islands"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 150000,
-        "annual_max": 200000,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 150000.0,
-        "max": 200000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-02T20:50:03.292",
-      "apply_url": "https://kobrekim.wd1.myworkdayjobs.com/KobreKim_Careers/job/New-York-City-NY-United-States-of-America/AI-Engineer_R-100580",
-      "job_url": "https://jobsglitch.com/jobs/6b10847bbbdea8a71e7bba9d",
-      "source": "workday"
-    },
-    {
-      "id": "6b10fb3b95371b7a83225fc4",
-      "company": "CACI",
-      "title": "AI Engineer",
-      "locations": [
-        "Denver, CO, US"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": false,
-      "salary": {
-        "annual_min": 108400,
-        "annual_max": 227500,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 108400.0,
-        "max": 227500.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-03T05:16:44.322",
-      "apply_url": "https://caci.wd1.myworkdayjobs.com/External/job/Denver-CO-US/AI-Engineer_333066",
-      "job_url": "https://jobsglitch.com/jobs/6b10fb3b95371b7a83225fc4",
-      "source": "workday"
-    },
-    {
-      "id": "6b11875663b36febd1bd9bc7",
-      "company": "Groundswell",
-      "title": "Senior Applied AI Engineer",
-      "locations": [
-        "Remote - Virginia",
-        "Remote - Washington D.C.",
-        "Remote - Wyoming",
-        "Remote - Wisconsin",
-        "Remote - West Virginia",
-        "Remote - Washington",
-        "Remote - Vermont",
-        "Remote - Utah",
-        "Remote - Texas",
-        "Remote - Tennessee",
-        "Remote - South Dakota",
-        "Remote - South Carolina",
-        "Remote - Rhode Island",
-        "Remote - Pennsylvania",
-        "Remote - Oregon",
-        "Remote - Oklahoma",
-        "Remote - Ohio",
-        "Remote - North Dakota",
-        "Remote - North Carolina",
-        "Remote - New York",
-        "Remote - New Mexico",
-        "Remote - New Jersey",
-        "Remote - New Hampshire",
-        "Remote - Nevada",
-        "Remote - Nebraska",
-        "Remote - Montana",
-        "Remote - Missouri",
-        "Remote - Mississippi",
-        "Remote - Minnesota",
-        "Remote - Michigan",
-        "Remote - Massachusetts",
-        "Remote - Maryland",
-        "Remote - Maine",
-        "Remote - Louisiana",
-        "Remote - Kentucky",
-        "Remote - Kansas",
-        "Remote - Iowa",
-        "Remote - Indiana",
-        "Remote - Illinois",
-        "Remote - Idaho",
-        "Remote - Hawaii",
-        "Remote - Georgia",
-        "Remote - Florida",
-        "Remote - Delaware",
-        "Remote - Connecticut",
-        "Remote - Colorado",
-        "Remote - California",
-        "Remote - Arkansas",
-        "Remote - Arizona",
-        "Remote - Alaska",
-        "Remote - Alabama"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": true,
-      "salary": {
-        "annual_min": 149748,
-        "annual_max": 205305,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 149748.0,
-        "max": 205305.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-05T15:45:27.519",
-      "apply_url": "https://groundswell.wd12.myworkdayjobs.com/groundswell/job/Remote---Virginia/Senior-Applied-AI-Engineer_JR101094",
-      "job_url": "https://jobsglitch.com/jobs/6b11875663b36febd1bd9bc7",
-      "source": "workday"
-    },
-    {
-      "id": "6b116fc663b36febd1b4e1d8",
-      "company": "Barclays",
-      "title": "Senior AI Engineer – VP",
-      "locations": [
-        "Building 400-Whippany Campus, Jefferson Park"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 170000,
-        "annual_max": 230000,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 170000.0,
-        "max": 230000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-05T00:17:22.112",
-      "apply_url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Building-400-Whippany-Campus-Jefferson-Park/Senior-AI-Engineer---VP_JR-0000141673-1",
-      "job_url": "https://jobsglitch.com/jobs/6b116fc663b36febd1b4e1d8",
-      "source": "workday"
-    },
-    {
-      "id": "6b12e00a58a48a421966fd34",
-      "company": "Groundswell",
-      "title": "Associate Applied AI Engineer",
-      "locations": [
-        "Remote - Virginia",
-        "Remote - Washington D.C.",
-        "Remote - Wyoming",
-        "Remote - Wisconsin",
-        "Remote - West Virginia",
-        "Remote - Washington",
-        "Remote - Vermont",
-        "Remote - Utah",
-        "Remote - Texas",
-        "Remote - Tennessee",
-        "Remote - South Dakota",
-        "Remote - South Carolina",
-        "Remote - Rhode Island",
-        "Remote - Pennsylvania",
-        "Remote - Oregon",
-        "Remote - Oklahoma",
-        "Remote - Ohio",
-        "Remote - North Dakota",
-        "Remote - North Carolina",
-        "Remote - New York",
-        "Remote - New Mexico",
-        "Remote - New Jersey",
-        "Remote - New Hampshire",
-        "Remote - Nevada",
-        "Remote - Nebraska",
-        "Remote - Montana",
-        "Remote - Missouri",
-        "Remote - Mississippi",
-        "Remote - Minnesota",
-        "Remote - Michigan",
-        "Remote - Massachusetts",
-        "Remote - Maryland",
-        "Remote - Maine",
-        "Remote - Louisiana",
-        "Remote - Kentucky",
-        "Remote - Kansas",
-        "Remote - Iowa",
-        "Remote - Indiana",
-        "Remote - Illinois",
-        "Remote - Idaho",
-        "Remote - Hawaii",
-        "Remote - Georgia",
-        "Remote - Florida",
-        "Remote - Delaware",
-        "Remote - Connecticut",
-        "Remote - Colorado",
-        "Remote - California",
-        "Remote - Arkansas",
-        "Remote - Arizona",
-        "Remote - Alaska",
-        "Remote - Alabama"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": true,
-      "salary": {
-        "annual_min": 88177,
-        "annual_max": 171637,
-        "currency": "USD",
-        "band": "75k-100k",
-        "min": 88177.0,
-        "max": 171637.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-05T15:45:27.519",
-      "apply_url": "https://groundswell.wd12.myworkdayjobs.com/groundswell/job/Remote---Virginia/Associate-Applied-AI-Engineer_JR101096",
-      "job_url": "https://jobsglitch.com/jobs/6b12e00a58a48a421966fd34",
-      "source": "workday"
-    },
-    {
-      "id": "6b10a1c610738c2090014774",
-      "company": "Ironclad Defense Works",
-      "title": "Data Scientist / AI Engineer",
-      "locations": [
-        "Norfolk, VA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 135000,
-        "annual_max": 165000,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 135000.0,
-        "max": 165000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-06T17:42:08.286",
-      "apply_url": "https://ironcladdefenseworks.applytojob.com/apply/ZKqh7xE4KK/Data-Scientist-AI-Engineer",
-      "job_url": "https://jobsglitch.com/jobs/6b10a1c610738c2090014774",
-      "source": "jazzhr"
-    },
-    {
-      "id": "6b12d57b606a0fc88005296e",
-      "company": "Nelnet",
-      "title": "AI Engineer - Google Cloud",
-      "locations": [
-        "Remote",
-        "Madison, WI",
-        "Centennial, CO"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": true,
-      "salary": {
-        "annual_min": 120000,
-        "annual_max": 160000,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 120000.0,
-        "max": 160000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-05T16:30:56.178",
-      "apply_url": "https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Remote/AI-Engineer---Google-Cloud_R23425",
-      "job_url": "https://jobsglitch.com/jobs/6b12d57b606a0fc88005296e",
-      "source": "workday"
-    },
-    {
-      "id": "6b121a630cd1cf477edbcc50",
-      "company": "LEIDOS",
-      "title": "Senior AI Platform Engineer",
-      "locations": [
-        "Adelphi, MD"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 107900,
-        "annual_max": 195050,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 107900.0,
-        "max": 195050.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-06T02:43:14.399",
-      "apply_url": "https://leidos.wd5.myworkdayjobs.com/External/job/Adelphi-MD/Senior-AI-Platform-Engineer_R-00192138",
-      "job_url": "https://jobsglitch.com/jobs/6b121a630cd1cf477edbcc50",
-      "source": "workday"
-    },
-    {
-      "id": "6b10ac8210738c2090044e32",
-      "company": "Booz Allen Hamilton_United States",
-      "title": "Agentic AI and Data Engineer",
-      "locations": [
-        "Honolulu, HI"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 99000,
-        "annual_max": 225000,
-        "currency": "USD",
-        "band": "75k-100k",
-        "min": 99000.0,
-        "max": 225000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-03T13:12:50.110",
-      "apply_url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Honolulu-HI/Agentic-AI-and-Data-Engineer_R0254632",
-      "job_url": "https://jobsglitch.com/jobs/6b10ac8210738c2090044e32",
-      "source": "workday"
-    },
-    {
-      "id": "6b133aeeb55cab6e800d36c4",
-      "company": "Revvity",
-      "title": "Senior Full Stack Software Engineer – AI/ML & MaaS (Remote - US)",
-      "locations": [
-        "US Remote - MA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": true,
-      "salary": {
-        "annual_min": 130000,
-        "annual_max": 220000,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 130000.0,
-        "max": 220000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-05T22:13:25.615",
-      "apply_url": "https://revvity.wd103.myworkdayjobs.com/External/job/US-Remote---MA/Senior-Full-Stack-Software-Engineer---AI-ML---MaaS--Remote---US-_JR-042930",
-      "job_url": "https://jobsglitch.com/jobs/6b133aeeb55cab6e800d36c4",
-      "source": "workday"
-    },
-    {
-      "id": "6b108c7dbbdea8a71e7e6ae0",
-      "company": "Rockwell Automation",
-      "title": "Software Engineer, Project, AI Platforms",
-      "locations": [
-        "Mayfield Heights, Ohio, United States",
-        "Sacramento, California, United States"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": false,
-      "salary": {
-        "annual_min": 172560,
-        "annual_max": 258840,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 172560.0,
-        "max": 258840.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-02T00:00:00.000",
-      "last_checked_at": "2026-12-04T12:01:08.625",
-      "apply_url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mayfield-Heights-Ohio-United-States/Software-Engineer--Project--AI-Platforms_R26-7926-1",
-      "job_url": "https://jobsglitch.com/jobs/6b108c7dbbdea8a71e7e6ae0",
-      "source": "workday"
-    },
-    {
-      "id": "6b1232638a6687c23199dd92",
-      "company": "Zoox",
-      "title": "Machine Learning Engineer - Behavior Integration",
-      "locations": [
-        "Foster City, CA"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote_friendly": false,
-      "salary": {
-        "annual_min": 199000,
-        "annual_max": 283000,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 199000.0,
-        "max": 283000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-01T23:51:49.790",
-      "last_checked_at": "2026-12-07T12:27:33.759",
-      "apply_url": "https://jobs.lever.co/zoox/efea385b-ccc1-4f07-b0be-0e9c82bd7b07",
-      "job_url": "https://jobsglitch.com/jobs/6b1232638a6687c23199dd92",
-      "source": "lever"
-    },
-    {
-      "id": "6b0f8a62cd9baf68ca20a2cc",
-      "company": "Zoo",
-      "title": "Staff Software Engineer, CNC Programming",
-      "locations": [
-        "Los Angeles, California, United States; Remote"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": true,
-      "salary": {
-        "annual_min": 165000,
-        "annual_max": 215000,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 165000.0,
-        "max": 215000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-01T23:38:21.000",
-      "last_checked_at": "2026-12-07T01:20:10.341",
-      "apply_url": "https://zoo.dev/jobs/4758295005?gh_jid=4758295005",
-      "job_url": "https://jobsglitch.com/jobs/6b0f8a62cd9baf68ca20a2cc",
-      "source": "greenhouse"
-    },
-    {
-      "id": "6b0f75f4cd9baf68ca19c2a8",
-      "company": "Roblox",
-      "title": "Principal Software Engineer - Game Engine Security",
-      "locations": [
-        "San Mateo, CA, United States"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 345040,
-        "annual_max": 399420,
-        "currency": "USD",
-        "band": "200k+",
-        "min": 345040.0,
-        "max": 399420.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-01T22:12:59.000",
-      "last_checked_at": "2026-12-07T10:13:21.862",
-      "apply_url": "https://careers.roblox.com/jobs/8430757?gh_jid=8430757",
-      "job_url": "https://jobsglitch.com/jobs/6b0f75f4cd9baf68ca19c2a8",
-      "source": "greenhouse"
-    },
-    {
-      "id": "6b0f6570cd9baf68ca141a72",
-      "company": "Waymo",
-      "title": "Machine Learning Engineer, DRV, Scenes",
-      "locations": [
-        "Mountain View, California, United States, San Francisco"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 175000,
-        "annual_max": 215000,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 175000.0,
-        "max": 215000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-01T22:09:06.000",
-      "last_checked_at": "2026-12-07T12:33:42.289",
-      "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8435392",
-      "job_url": "https://jobsglitch.com/jobs/6b0f6570cd9baf68ca141a72",
-      "source": "greenhouse"
-    },
-    {
-      "id": "6b0f478e7f80881422b3b851",
-      "company": "Databricks",
-      "title": "Sr. Staff Product Security Engineer",
-      "locations": [
-        "United States"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 228600,
-        "annual_max": 314250,
-        "currency": "USD",
-        "band": "200k+",
-        "min": 228600.0,
-        "max": 314250.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-01T21:41:09.000",
-      "last_checked_at": "2026-12-07T08:13:10.649",
-      "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8614587002",
-      "job_url": "https://jobsglitch.com/jobs/6b0f478e7f80881422b3b851",
-      "source": "greenhouse"
-    },
-    {
-      "id": "6b0f3a0a7f80881422b0215e",
-      "company": "OpenGov",
-      "title": "Staff Software Engineer",
-      "locations": [
-        "US | Massachusetts | Boston"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": false,
-      "salary": {
-        "annual_min": 205000,
-        "annual_max": 227000,
-        "currency": "USD",
-        "band": "200k+",
-        "min": 205000.0,
-        "max": 227000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-01T20:49:05.464",
-      "last_checked_at": "2026-12-07T13:00:38.627",
-      "apply_url": "https://jobs.ashbyhq.com/opengov/b36c4068-3ef4-4271-95c8-4a6f9ea631ba",
-      "job_url": "https://jobsglitch.com/jobs/6b0f3a0a7f80881422b0215e",
-      "source": "ashby"
-    },
-    {
-      "id": "6b0f4aa87f80881422b4645d",
-      "company": "The Trade Desk",
-      "title": "Senior Applied Scientist, Measurement",
-      "locations": [
-        "New York",
-        "Bellevue"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": null,
-      "salary": {
-        "annual_min": 124900,
-        "annual_max": 228900,
-        "currency": "USD",
-        "band": "100k-150k",
-        "min": 124900.0,
-        "max": 228900.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-01T20:22:24.000",
-      "last_checked_at": "2026-12-07T12:35:39.216",
-      "apply_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5313499007",
-      "job_url": "https://jobsglitch.com/jobs/6b0f4aa87f80881422b4645d",
-      "source": "greenhouse"
-    },
-    {
-      "id": "6b153adce47e65238abb08a0",
-      "company": "Dell",
-      "title": "Validation Senior Principal Software Engineer",
-      "locations": [
-        "Round Rock, TX, United States"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": false,
-      "salary": {
-        "annual_min": 200000,
-        "annual_max": 275000,
-        "currency": "USD",
-        "band": "200k+",
-        "min": 200000.0,
-        "max": 275000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-01T19:20:23.000",
-      "last_checked_at": "2026-12-07T13:17:09.109",
-      "apply_url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/301210",
-      "job_url": "https://jobsglitch.com/jobs/6b153adce47e65238abb08a0",
-      "source": "oracle_hcm"
-    },
-    {
-      "id": "6b0f32a97f80881422adfffd",
-      "company": "Smartsheet",
-      "title": "Sr. Software Engineer II, AI Experience (Remote Eligible)",
-      "locations": [
-        "-REMOTE, USA-"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote_friendly": true,
-      "salary": {
-        "annual_min": 175000,
-        "annual_max": 245000,
-        "currency": "USD",
-        "band": "150k-200k",
-        "min": 175000.0,
-        "max": 245000.0,
-        "period": "yearly",
-        "is_estimated": false
-      },
-      "posted_at": "2026-12-01T19:12:53.000",
-      "last_checked_at": "2026-12-07T14:57:57.404",
-      "apply_url": "https://job-boards.greenhouse.io/smartsheet/jobs/8434679",
-      "job_url": "https://jobsglitch.com/jobs/6b0f32a97f80881422adfffd",
       "source": "greenhouse"
     }
   ]
