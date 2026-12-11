@@ -1,3 +1,5 @@
+**This list is no longer updated** and the repository is archived. Live, searchable jobs read from employers' own hiring systems are at [jobsglitch.com](https://jobsglitch.com/jobs?utm_source=github&utm_medium=archived-list&utm_campaign=awesome-ai-jobs). New grad and entry-level US tech jobs: [Jobsglitch/new-grad-tech-jobs-usa](https://github.com/Jobsglitch/new-grad-tech-jobs-usa).
+
 # Awesome AI jobs: Staff+ and AI engineering roles with posted pay
 
 Staff, principal and AI engineering roles where the employer states the pay, taken from companies' own career pages and rebuilt every day. Closed roles drop off.
